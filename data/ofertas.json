@@ -676,7 +676,30 @@
       "vitrine": "https://meli.la/2RkZDsG",
       "whatsapp": "https://meli.la/2RkZDsG"
     },
-    "numero": 42
+    "numero": 42,
+    "copy": {
+      "titulo_curto": "Kit 3 organizadores de geladeira",
+      "gancho": "O item que eu mais uso na cozinha do restaurante",
+      "dica_chef": "Separar frutas e verduras em potes com tampa ajuda a ver o que tem e a usar tudo antes de estragar.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "22% abaixo do preço cheio"
+      ],
+      "video": {
+        "gancho": "Olha esse achado de cozinha.",
+        "produto": "Kit 3 organizadores de geladeira.",
+        "dica": "Separar frutas e verduras em potes com tampa ajuda a ver o que tem e a usar tudo antes de estragar."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur27:3585428942",
@@ -954,7 +977,30 @@
     "links": {
       "whatsapp": "https://meli.la/1GTRXTn"
     },
-    "numero": 45
+    "numero": 45,
+    "copy": {
+      "titulo_curto": "Frigideiras Tramontina Turim",
+      "gancho": "Cozinha de chef gastando pouco",
+      "dica_chef": "Tampa ajuda a terminar o cozimento por igual sem ressecar. Evite utensílio de metal para o antiaderente durar anos.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Cozinha de chef gastando pouco? Olha isso.",
+        "produto": "Frigideiras Tramontina Turim.",
+        "dica": "Tampa ajuda a terminar o cozimento por igual sem ressecar."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur37:2745845031",
@@ -1299,7 +1345,30 @@
     "links": {
       "whatsapp": "https://meli.la/2SjH3zR"
     },
-    "numero": 44
+    "numero": 44,
+    "copy": {
+      "titulo_curto": "Liquidificador Mondial Easy Power 550",
+      "gancho": "Cozinha de chef gastando pouco",
+      "dica_chef": "Simples e barato para suco, vitamina e molho. Para quente, deixe esfriar um pouco e abra a tampinha para sair o vapor.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Cozinha de chef gastando pouco? Olha isso.",
+        "produto": "Liquidificador Mondial Easy Power 550.",
+        "dica": "Simples e barato para suco, vitamina e molho."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur50:4016421685",
@@ -1477,7 +1546,30 @@
       "vitrine": "https://meli.la/1QWUyNu",
       "whatsapp": "https://meli.la/1QWUyNu"
     },
-    "numero": 43
+    "numero": 43,
+    "copy": {
+      "titulo_curto": "Cafeteira elétrica Elgin Coffee Break",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Para casa cheia ou visita. Use uma colher de pó por xícara e tire a jarra da base logo, para o café não amargar.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Isso resolve um problema chato da cozinha.",
+        "produto": "Cafeteira elétrica Elgin Coffee Break.",
+        "dica": "Para casa cheia ou visita."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur56:3384932072",
@@ -2706,7 +2798,33 @@
     "nota_chef": "",
     "keyword": "fatiador de legumes",
     "coletado_em": "2026-11-29T16:09:21.043145-03:00",
-    "links": {}
+    "links": {
+      "whatsapp": "https://www.mundovem.com.br/forma-para-dadinho-de-tapioca-35mm-vermelha-em-silicone-preto-linha-profissional-cook-vem/p"
+    },
+    "numero": 71,
+    "copy": {
+      "titulo_curto": "Forma para Dadinho de Tapioca 35mm",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Olha esse achado de cozinha.",
+        "produto": "Forma para Dadinho de Tapioca 35mm.",
+        "dica": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "lomadee:2666",
