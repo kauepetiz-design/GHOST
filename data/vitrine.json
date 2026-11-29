@@ -1,5 +1,55 @@
 [
   {
+    "numero": 20,
+    "titulo": "Panela de pressão Brinox Ceramic Life",
+    "preco": 199.99,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_681726-MLA99524592290_122025-AB.webp",
+    "link": "https://meli.la/285BAka",
+    "atualizado": "29/11/2026 17:49"
+  },
+  {
+    "numero": 19,
+    "titulo": "Air fryer 4 L Mondial 1500 W",
+    "preco": 249.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-AB.webp",
+    "link": "https://meli.la/2D8XfNY",
+    "atualizado": "29/11/2026 17:49"
+  },
+  {
+    "numero": 5,
+    "titulo": "Jogo de taças bowls de vidro",
+    "preco": 23.9,
+    "preco_de": 39.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-O-jogo-de-tacas-bowls-de-vidro-para-sobremesas-e-sorvete.webp",
+    "link": "https://meli.la/1NTGSPw",
+    "atualizado": "29/11/2026 17:49"
+  },
+  {
+    "numero": 4,
+    "titulo": "Jogo de panelas antiaderente cerâmica",
+    "preco": 479.99,
+    "preco_de": 633.49,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689204-MLB82249899483_022025-AB.webp",
+    "link": "https://meli.la/2Y9cBfF",
+    "atualizado": "29/11/2026 17:49"
+  },
+  {
+    "numero": 2,
+    "titulo": "Processador triturador elétrico",
+    "preco": 75.9,
+    "preco_de": 129.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_613992-MLB110351987191_042026-O-processador-triturador-eletrico-de-alimentos-inox-2-litros.webp",
+    "link": "https://meli.la/2TXS1nT",
+    "atualizado": "29/11/2026 17:49"
+  },
+  {
     "numero": 18,
     "titulo": "Batedeira planetária Mondial 700 W",
     "preco": 279.9,
@@ -100,16 +150,6 @@
     "atualizado": "28/11/2026 21:29"
   },
   {
-    "numero": 5,
-    "titulo": "Jogo de taças bowls de vidro",
-    "preco": 23.9,
-    "preco_de": 39.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-O-jogo-de-tacas-bowls-de-vidro-para-sobremesas-e-sorvete.webp",
-    "link": "https://meli.la/1NTGSPw",
-    "atualizado": "28/11/2026 17:30"
-  },
-  {
     "numero": 30,
     "titulo": "Kit 10 potes 750 ml com tampa e trava",
     "preco": 33.9,
@@ -138,26 +178,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_777723-MLA109742348077_032026-AB.webp",
     "link": "https://meli.la/1dF6658",
     "atualizado": "28/11/2026 05:52"
-  },
-  {
-    "numero": 4,
-    "titulo": "Jogo de panelas antiaderente cerâmica",
-    "preco": 479.99,
-    "preco_de": 633.49,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689204-MLB82249899483_022025-AB.webp",
-    "link": "https://meli.la/2Y9cBfF",
-    "atualizado": "28/11/2026 05:52"
-  },
-  {
-    "numero": 2,
-    "titulo": "Processador triturador elétrico",
-    "preco": 75.9,
-    "preco_de": 129.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_613992-MLB110351987191_042026-O-processador-triturador-eletrico-de-alimentos-inox-2-litros.webp",
-    "link": "https://meli.la/2TXS1nT",
-    "atualizado": "28/11/2026 00:14"
   },
   {
     "numero": 13,
@@ -310,16 +330,6 @@
     "atualizado": "25/11/2026 17:28"
   },
   {
-    "numero": 20,
-    "titulo": "Panela de pressão Brinox Ceramic Life",
-    "preco": 199.99,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_681726-MLA99524592290_122025-AB.webp",
-    "link": "https://meli.la/285BAka",
-    "atualizado": "25/11/2026 06:46"
-  },
-  {
     "numero": 70,
     "titulo": "Assadeira para Pão de Semolina",
     "preco": 265.17,
@@ -328,16 +338,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
     "link": "https://lmdee.link/onrvruRIfenp",
     "atualizado": "24/11/2026 07:51"
-  },
-  {
-    "numero": 19,
-    "titulo": "Air fryer 4 L Mondial 1500 W",
-    "preco": 249.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-AB.webp",
-    "link": "https://meli.la/2D8XfNY",
-    "atualizado": "24/11/2026 04:11"
   },
   {
     "numero": 11,
