@@ -1,5 +1,35 @@
 [
   {
+    "numero": 18,
+    "titulo": "Batedeira planetária Mondial 700 W",
+    "preco": 279.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_876522-MLA99990720373_112025-AB.webp",
+    "link": "https://meli.la/1H1Mogs",
+    "atualizado": "29/11/2026 16:09"
+  },
+  {
+    "numero": 32,
+    "titulo": "Kit 4 utensílios inox: colher, concha",
+    "preco": 29.0,
+    "preco_de": 49.99,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_620484-MLB83922857128_042025-AB.webp",
+    "link": "https://meli.la/2qxTMW9",
+    "atualizado": "29/11/2026 16:09"
+  },
+  {
+    "numero": 24,
+    "titulo": "Panela de arroz elétrica Dako 4 L",
+    "preco": 160.89,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689924-MLA99949592111_112025-AB.webp",
+    "link": "https://meli.la/171CqHo",
+    "atualizado": "29/11/2026 16:09"
+  },
+  {
     "numero": 16,
     "titulo": "Conjunto de 5 panelas Brinox Ceramic",
     "preco": 295.0,
@@ -290,16 +320,6 @@
     "atualizado": "25/11/2026 06:46"
   },
   {
-    "numero": 18,
-    "titulo": "Batedeira planetária Mondial 700 W",
-    "preco": 279.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_876522-MLA99990720373_112025-AB.webp",
-    "link": "https://meli.la/1H1Mogs",
-    "atualizado": "24/11/2026 18:06"
-  },
-  {
     "numero": 70,
     "titulo": "Assadeira para Pão de Semolina",
     "preco": 265.17,
@@ -358,16 +378,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_949846-MLA112368844650_062026-AB.webp",
     "link": "https://meli.la/13G1iVU",
     "atualizado": "22/11/2026 05:01"
-  },
-  {
-    "numero": 24,
-    "titulo": "Panela de arroz elétrica Dako 4 L",
-    "preco": 160.89,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689924-MLA99949592111_112025-AB.webp",
-    "link": "https://meli.la/171CqHo",
-    "atualizado": "21/11/2026 20:47"
   },
   {
     "numero": 77,
@@ -488,16 +498,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_910536-MLA118811051627_102026-AB.webp",
     "link": "https://meli.la/1MrpHgC",
     "atualizado": "09/11/2026 04:54"
-  },
-  {
-    "numero": 32,
-    "titulo": "Kit 4 Utensílios Inox",
-    "preco": 29.0,
-    "preco_de": 49.99,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_620484-MLB83922857128_042025-AB.webp",
-    "link": "https://meli.la/2qxTMW9",
-    "atualizado": "08/11/2026 18:06"
   },
   {
     "numero": 56,
