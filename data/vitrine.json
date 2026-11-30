@@ -1,5 +1,35 @@
 [
   {
+    "numero": 21,
+    "titulo": "Air fryer 3,5 L Mondial 1500 W",
+    "preco": 194.74,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_752803-MLA99685375508_122025-AB.webp",
+    "link": "https://meli.la/28wfEyW",
+    "atualizado": "29/11/2026 23:39"
+  },
+  {
+    "numero": 28,
+    "titulo": "Liquidificador Electrolux 1000 W 2,7",
+    "preco": 135.79,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_609283-MLA91471706618_092025-AB.webp",
+    "link": "https://meli.la/2X9MJQi",
+    "atualizado": "29/11/2026 23:39"
+  },
+  {
+    "numero": 11,
+    "titulo": "Torneira gourmet flexível de parede",
+    "preco": 27.98,
+    "preco_de": 59.97,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_746561-MLA111291534913_052026-AB.webp",
+    "link": "https://meli.la/1i99JjY",
+    "atualizado": "29/11/2026 23:39"
+  },
+  {
     "numero": 20,
     "titulo": "Panela de pressão Brinox Ceramic Life",
     "preco": 199.99,
@@ -310,16 +340,6 @@
     "atualizado": "26/11/2026 06:26"
   },
   {
-    "numero": 21,
-    "titulo": "Air fryer 3,5 L Mondial 1500 W",
-    "preco": 194.74,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_752803-MLA99685375508_122025-AB.webp",
-    "link": "https://meli.la/28wfEyW",
-    "atualizado": "26/11/2026 00:29"
-  },
-  {
     "numero": 79,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 350.0,
@@ -338,16 +358,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
     "link": "https://lmdee.link/onrvruRIfenp",
     "atualizado": "24/11/2026 07:51"
-  },
-  {
-    "numero": 11,
-    "titulo": "Torneira gourmet flexível de parede",
-    "preco": 27.98,
-    "preco_de": 59.97,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_746561-MLA111291534913_052026-AB.webp",
-    "link": "https://meli.la/1i99JjY",
-    "atualizado": "23/11/2026 05:58"
   },
   {
     "numero": 12,
@@ -398,16 +408,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183468/104463_1.jpg?v=639221615503670000",
     "link": "https://lmdee.link/WXuFSkXPbm6U",
     "atualizado": "21/11/2026 05:14"
-  },
-  {
-    "numero": 28,
-    "titulo": "Liquidificador Electrolux 1000 W 2,7",
-    "preco": 135.79,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_609283-MLA91471706618_092025-AB.webp",
-    "link": "https://meli.la/2X9MJQi",
-    "atualizado": "19/11/2026 23:14"
   },
   {
     "numero": 74,

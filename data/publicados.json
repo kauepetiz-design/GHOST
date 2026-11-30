@@ -6098,5 +6098,21 @@
     "titulo": "Panela de pressão Brinox Ceramic Life 4,2 L",
     "plataforma": "mercadolivre",
     "post_id": "18114139856236507"
+  },
+  {
+    "id": "mercadolivre:cur10:4020084223",
+    "canal": "telegram",
+    "quando": "2026-11-29T23:39:05.512471-03:00",
+    "numero": 11,
+    "titulo": "Torneira gourmet flexível de parede com 2 jatos",
+    "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur50:4016421685",
+    "canal": "telegram",
+    "quando": "2026-11-29T23:39:07.474533-03:00",
+    "numero": 28,
+    "titulo": "Liquidificador Electrolux 1000 W 2,7 L com TriForce",
+    "plataforma": "mercadolivre"
   }
 ]
