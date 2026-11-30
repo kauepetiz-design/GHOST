@@ -1,5 +1,35 @@
 [
   {
+    "numero": 8,
+    "titulo": "Kit 10 potes de vidro 370 ml",
+    "preco": 75.77,
+    "preco_de": 159.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_605578-MLA113633610823_062026-AB.webp",
+    "link": "https://meli.la/1SJy8Mj",
+    "atualizado": "30/11/2026 06:47"
+  },
+  {
+    "numero": 33,
+    "titulo": "Jogo de 6 taças Diamond de vidro 330",
+    "preco": 32.88,
+    "preco_de": 54.99,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_910536-MLA118811051627_102026-AB.webp",
+    "link": "https://meli.la/1MrpHgC",
+    "atualizado": "30/11/2026 06:47"
+  },
+  {
+    "numero": 5,
+    "titulo": "Jogo de taças bowls de vidro",
+    "preco": 23.9,
+    "preco_de": 39.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-O-jogo-de-tacas-bowls-de-vidro-para-sobremesas-e-sorvete.webp",
+    "link": "https://meli.la/1NTGSPw",
+    "atualizado": "30/11/2026 06:47"
+  },
+  {
     "numero": 3,
     "titulo": "Cafeteira elétrica Electrolux inox",
     "preco": 93.5,
@@ -57,16 +87,6 @@
     "plataforma": "mercadolivre",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-AB.webp",
     "link": "https://meli.la/2D8XfNY",
-    "atualizado": "29/11/2026 17:49"
-  },
-  {
-    "numero": 5,
-    "titulo": "Jogo de taças bowls de vidro",
-    "preco": 23.9,
-    "preco_de": 39.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-O-jogo-de-tacas-bowls-de-vidro-para-sobremesas-e-sorvete.webp",
-    "link": "https://meli.la/1NTGSPw",
     "atualizado": "29/11/2026 17:49"
   },
   {
@@ -290,16 +310,6 @@
     "atualizado": "27/11/2026 00:37"
   },
   {
-    "numero": 8,
-    "titulo": "Kit 10 potes de vidro 370 ml",
-    "preco": 75.77,
-    "preco_de": 159.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_605578-MLA113633610823_062026-AB.webp",
-    "link": "https://meli.la/1SJy8Mj",
-    "atualizado": "27/11/2026 00:37"
-  },
-  {
     "numero": 67,
     "titulo": "Forma para Dadinho de Tapioca 35MM",
     "preco": 302.17,
@@ -488,16 +498,6 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-midfh4f9pmo677",
     "link": "https://lmdee.link/y5NLdHrs5M3h",
     "atualizado": "09/11/2026 18:25"
-  },
-  {
-    "numero": 33,
-    "titulo": "jogo 6 tacas diamond vidro 330 ml",
-    "preco": 32.88,
-    "preco_de": 54.99,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_910536-MLA118811051627_102026-AB.webp",
-    "link": "https://meli.la/1MrpHgC",
-    "atualizado": "09/11/2026 04:54"
   },
   {
     "numero": 56,
