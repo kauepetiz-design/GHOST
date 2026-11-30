@@ -6114,5 +6114,14 @@
     "numero": 28,
     "titulo": "Liquidificador Electrolux 1000 W 2,7 L com TriForce",
     "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur45:3758198340",
+    "canal": "threads",
+    "quando": "2026-11-29T23:39:55.946535-03:00",
+    "numero": 21,
+    "titulo": "Air fryer 3,5 L Mondial 1500 W",
+    "plataforma": "mercadolivre",
+    "post_id": "17919738510551873"
   }
 ]
