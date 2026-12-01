@@ -1,5 +1,35 @@
 [
   {
+    "numero": 1,
+    "titulo": "Sanduicheira multilaser grill gourmet",
+    "preco": 54.99,
+    "preco_de": 199.0,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_798833-MLA99962055785_112025-O.webp",
+    "link": "https://meli.la/1UtKSFu",
+    "atualizado": "30/11/2026 21:00"
+  },
+  {
+    "numero": 34,
+    "titulo": "Cortador fatiador ralador de legumes",
+    "preco": 39.77,
+    "preco_de": 59.99,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894077-MLA115247245255_072026-AB.webp",
+    "link": "https://meli.la/2iAN7g6",
+    "atualizado": "30/11/2026 21:00"
+  },
+  {
+    "numero": 6,
+    "titulo": "Jogo 6 copos baixos Diamond 300 ml",
+    "preco": 24.9,
+    "preco_de": 39.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_808354-MLB112328830831_052026-O-jogo-6-copos-baixos-diamond-300ml-vidro-resistente-diamante.webp",
+    "link": "https://meli.la/2uCZfLN",
+    "atualizado": "30/11/2026 21:00"
+  },
+  {
     "numero": 8,
     "titulo": "Kit 10 potes de vidro 370 ml",
     "preco": 75.77,
@@ -158,26 +188,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_990225-MLA116049570700_092026-AB.webp",
     "link": "https://meli.la/1BFE1Be",
     "atualizado": "29/11/2026 05:40"
-  },
-  {
-    "numero": 1,
-    "titulo": "Sanduicheira multilaser grill gourmet",
-    "preco": 54.99,
-    "preco_de": 199.0,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_798833-MLA99962055785_112025-O.webp",
-    "link": "https://meli.la/1UtKSFu",
-    "atualizado": "29/11/2026 05:40"
-  },
-  {
-    "numero": 6,
-    "titulo": "Jogo 6 copos baixos Diamond 300 ml",
-    "preco": 24.9,
-    "preco_de": 39.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_808354-MLB112328830831_052026-O-jogo-6-copos-baixos-diamond-300ml-vidro-resistente-diamante.webp",
-    "link": "https://meli.la/2uCZfLN",
-    "atualizado": "28/11/2026 22:32"
   },
   {
     "numero": 15,
@@ -528,16 +538,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_986730-MLA111359600349_052026-AB.webp",
     "link": "https://meli.la/19QD6GV",
     "atualizado": "01/11/2026 23:24"
-  },
-  {
-    "numero": 34,
-    "titulo": "Mandolin Inox Fatiador de Legumes",
-    "preco": 39.77,
-    "preco_de": 59.99,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894077-MLA115247245255_072026-AB.webp",
-    "link": "https://meli.la/2iAN7g6",
-    "atualizado": "01/11/2026 19:45"
   },
   {
     "numero": 40,
