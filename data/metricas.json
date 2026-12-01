@@ -94,5 +94,18 @@
       "instagram_reel": 4,
       "instagram_carrossel": 5
     }
+  },
+  {
+    "semana_fim": "2026-11-30",
+    "comissao_total": 0,
+    "vendas": 0,
+    "posts": {
+      "telegram": 33,
+      "whatsapp": 35,
+      "threads": 11,
+      "instagram": 3,
+      "instagram_reel": 2,
+      "instagram_carrossel": 5
+    }
   }
 ]
