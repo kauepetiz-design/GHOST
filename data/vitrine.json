@@ -1,5 +1,15 @@
 [
   {
+    "numero": 4,
+    "titulo": "Jogo de panelas antiaderente cerâmica",
+    "preco": 479.99,
+    "preco_de": 633.49,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689204-MLB82249899483_022025-AB.webp",
+    "link": "https://meli.la/2Y9cBfF",
+    "atualizado": "02/12/2026 18:59"
+  },
+  {
     "numero": 5,
     "titulo": "Jogo de taças bowls de vidro",
     "preco": 23.9,
@@ -38,16 +48,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/181932/104205_1.jpg?v=639002070324100000",
     "link": "https://lmdee.link/1a96Q69pbnjY",
     "atualizado": "01/12/2026 14:18"
-  },
-  {
-    "numero": 4,
-    "titulo": "Jogo de panelas antiaderente cerâmica",
-    "preco": 479.99,
-    "preco_de": 633.49,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689204-MLB82249899483_022025-AB.webp",
-    "link": "https://meli.la/2Y9cBfF",
-    "atualizado": "01/12/2026 13:36"
   },
   {
     "numero": 1,
