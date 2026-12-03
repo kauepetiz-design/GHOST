@@ -1,5 +1,15 @@
 [
   {
+    "numero": 6,
+    "titulo": "Jogo 6 copos baixos Diamond 300 ml",
+    "preco": 24.9,
+    "preco_de": 39.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_808354-MLB112328830831_052026-O-jogo-6-copos-baixos-diamond-300ml-vidro-resistente-diamante.webp",
+    "link": "https://meli.la/2uCZfLN",
+    "atualizado": "03/12/2026 12:16"
+  },
+  {
     "numero": 68,
     "titulo": "Forma para Dadinho de Tapioca 35mm",
     "preco": 302.17,
@@ -97,16 +107,6 @@
     "plataforma": "mercadolivre",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894077-MLA115247245255_072026-AB.webp",
     "link": "https://meli.la/2iAN7g6",
-    "atualizado": "30/11/2026 21:00"
-  },
-  {
-    "numero": 6,
-    "titulo": "Jogo 6 copos baixos Diamond 300 ml",
-    "preco": 24.9,
-    "preco_de": 39.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_808354-MLB112328830831_052026-O-jogo-6-copos-baixos-diamond-300ml-vidro-resistente-diamante.webp",
-    "link": "https://meli.la/2uCZfLN",
     "atualizado": "30/11/2026 21:00"
   },
   {
