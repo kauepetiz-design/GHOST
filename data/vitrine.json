@@ -1,5 +1,25 @@
 [
   {
+    "numero": 4,
+    "titulo": "Jogo de panelas antiaderente cerâmica",
+    "preco": 479.99,
+    "preco_de": 633.49,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689204-MLB82249899483_022025-AB.webp",
+    "link": "https://meli.la/2Y9cBfF",
+    "atualizado": "03/12/2026 22:58"
+  },
+  {
+    "numero": 16,
+    "titulo": "Conjunto de 5 panelas Brinox Ceramic",
+    "preco": 295.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_833994-MLA96143406807_102025-AB.webp",
+    "link": "https://meli.la/1NVpsto",
+    "atualizado": "03/12/2026 22:58"
+  },
+  {
     "numero": 1,
     "titulo": "Sanduicheira multilaser grill gourmet",
     "preco": 54.99,
@@ -58,16 +78,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_897550-MLA111138894183_052026-AB.webp",
     "link": "https://meli.la/1U1iWdD",
     "atualizado": "02/12/2026 19:39"
-  },
-  {
-    "numero": 4,
-    "titulo": "Jogo de panelas antiaderente cerâmica",
-    "preco": 479.99,
-    "preco_de": 633.49,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689204-MLB82249899483_022025-AB.webp",
-    "link": "https://meli.la/2Y9cBfF",
-    "atualizado": "02/12/2026 18:59"
   },
   {
     "numero": 5,
@@ -208,16 +218,6 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689924-MLA99949592111_112025-AB.webp",
     "link": "https://meli.la/171CqHo",
     "atualizado": "29/11/2026 16:09"
-  },
-  {
-    "numero": 16,
-    "titulo": "Conjunto de 5 panelas Brinox Ceramic",
-    "preco": 295.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_833994-MLA96143406807_102025-AB.webp",
-    "link": "https://meli.la/1NVpsto",
-    "atualizado": "29/11/2026 05:40"
   },
   {
     "numero": 31,
