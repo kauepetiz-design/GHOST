@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 88,
+  "proximo_numero": 89,
   "numeros": {
     "mercadolivre:cur3:3849204084": 1,
     "mercadolivre:cur2:3558990979": 2,
@@ -87,6 +87,7 @@
     "lomadee:1471": 84,
     "lomadee:2674": 85,
     "lomadee:2644": 86,
-    "lomadee:2488": 87
+    "lomadee:2488": 87,
+    "lomadee:2645": 88
   }
 }
