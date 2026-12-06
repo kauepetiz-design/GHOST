@@ -6648,5 +6648,45 @@
     "numero": 92,
     "titulo": "Taça de Vinho 450ml Natural em Policarbonato – Linha Salut VEM",
     "plataforma": "lomadee"
+  },
+  {
+    "id": "mercadolivre:cur1:2420699312",
+    "canal": "whatsapp",
+    "quando": "2026-12-06T16:27:21.353878-03:00",
+    "numero": 3,
+    "titulo": "Cafeteira elétrica Electrolux inox com filtro permanente",
+    "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur30:2384686910",
+    "canal": "whatsapp",
+    "quando": "2026-12-06T16:27:21.359322-03:00",
+    "numero": 7,
+    "titulo": "Jogo de panelas antiaderentes 10 peças Baunilha",
+    "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur42:822263710",
+    "canal": "whatsapp",
+    "quando": "2026-12-06T16:27:21.364788-03:00",
+    "numero": 15,
+    "titulo": "Jogo de panelas de cerâmica 5 peças, indução",
+    "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur43:940256003",
+    "canal": "whatsapp",
+    "quando": "2026-12-06T16:27:21.369803-03:00",
+    "numero": 16,
+    "titulo": "Conjunto de 5 panelas Brinox Ceramic Life Easy",
+    "plataforma": "mercadolivre"
+  },
+  {
+    "id": "lomadee:2459",
+    "canal": "whatsapp",
+    "quando": "2026-12-06T16:27:21.374949-03:00",
+    "numero": 93,
+    "titulo": "Ralo de Pia 12cm x 7cm Cinza em Silicone - Linha Facility VEM",
+    "plataforma": "lomadee"
   }
 ]
