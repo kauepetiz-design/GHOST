@@ -1,5 +1,15 @@
 [
   {
+    "numero": 2,
+    "titulo": "Processador triturador elétrico",
+    "preco": 75.9,
+    "preco_de": 129.9,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_613992-MLB110351987191_042026-O-processador-triturador-eletrico-de-alimentos-inox-2-litros.webp",
+    "link": "https://meli.la/2TXS1nT",
+    "atualizado": "06/12/2026 23:50"
+  },
+  {
     "numero": 17,
     "titulo": "Air fryer Electrolux Rita Lobo 5,6 L",
     "preco": 277.96,
@@ -227,16 +237,6 @@
     "plataforma": "mercadolivre",
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-O-jogo-de-tacas-bowls-de-vidro-para-sobremesas-e-sorvete.webp",
     "link": "https://meli.la/1NTGSPw",
-    "atualizado": "02/12/2026 05:50"
-  },
-  {
-    "numero": 2,
-    "titulo": "Processador triturador elétrico",
-    "preco": 75.9,
-    "preco_de": 129.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_613992-MLB110351987191_042026-O-processador-triturador-eletrico-de-alimentos-inox-2-litros.webp",
-    "link": "https://meli.la/2TXS1nT",
     "atualizado": "02/12/2026 05:50"
   },
   {
