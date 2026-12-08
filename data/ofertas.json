@@ -96,7 +96,30 @@
       "whatsapp": "https://meli.la/2TXS1nT",
       "threads": "https://meli.la/2TXS1nT"
     },
-    "numero": 2
+    "numero": 2,
+    "copy": {
+      "titulo_curto": "Processador triturador elétrico",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Cebola, alho e tempero picados em segundos. Corte em pedaços grandes antes, para não passar do ponto e virar purê.",
+      "beneficios": [
+        "Nota 4,7 de quem comprou",
+        "5.000 vendidos",
+        "42% abaixo do preço cheio"
+      ],
+      "video": {
+        "gancho": "Olha esse achado de cozinha.",
+        "produto": "Processador triturador elétrico.",
+        "dica": "Corte em pedaços grandes antes, para não passar do ponto e virar purê."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur3:3849204084",
@@ -2081,7 +2104,7 @@
     "fonte": "curadoria",
     "nota_chef": "Pesa tudo antes de começar o serviço — farinha, sal, proteína — e usa a tara para zerar o bowl, porque no rush da cozinha quem mede no olho erra a ficha e perde padronização.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2103,7 +2126,7 @@
     "fonte": "curadoria",
     "nota_chef": "Ferve 1,7 L em poucos minutos: use água filtrada para não acumular calcário e limpe o filtro do bico toda semana.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2125,7 +2148,7 @@
     "fonte": "curadoria",
     "nota_chef": "Leve e barata para o lanche do dia a dia, mas as placas não são removíveis: limpe ainda morna com pano úmido e nunca mergulhe na água, senão o antiaderente descasca.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2147,7 +2170,7 @@
     "fonte": "curadoria",
     "nota_chef": "Clássico de 750 W com grelha dupla ondulada: pré-aqueça com a tampa fechada e não aperte o sanduíche antes da hora, senão o recheio escapa e gruda na chapa.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {
       "whatsapp": "https://www.mercadolivre.com.br/sanduicheira-e-grill-mondial-master-grill-s-20-inox-750w/p/MLB22607777"
     },
@@ -2171,7 +2194,7 @@
     "fonte": "curadoria",
     "nota_chef": "Haste de inox que vai direto na panela quente para sopas e molhos, mas respeite o limite de 30 segundos ligado com 1 minuto de pausa — mixer barato morre de superaquecimento.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2193,7 +2216,7 @@
     "fonte": "curadoria",
     "nota_chef": "Grelha de mesa com 5 níveis de temperatura: use o nível alto para selar a carne e depois baixe para terminar o cozimento sem ressecar — e nunca ligue em tomada comum de 10 A, porque 2.000 W pedem tomada de 20 A.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2215,7 +2238,7 @@
     "fonte": "curadoria",
     "nota_chef": "Grelha dupla para fazer dois sanduíches de uma vez: pré-aqueça bem e não aperte o pão antes da hora, senão o recheio escapa.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {
       "whatsapp": "https://www.mercadolivre.com.br/sanduicheira-elgin-brunch-time-2-em-1-grill-antiaderente-preta-800w/p/MLB40003787"
     },
@@ -2239,7 +2262,7 @@
     "fonte": "curadoria",
     "nota_chef": "Chapa com revestimento fácil de limpar: limpe ainda morna com pano úmido e nunca use esponja de aço no antiaderente.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {
       "whatsapp": "https://www.mercadolivre.com.br/grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco/p/MLB22852655"
     },
@@ -2263,7 +2286,7 @@
     "fonte": "curadoria",
     "nota_chef": "Oito níveis e função descongelar: para pão de forma do freezer, use descongelar antes de tostar, e limpe a bandeja de migalhas sempre — migalha acumulada é o que queima e dá gosto de queimado.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2285,7 +2308,7 @@
     "fonte": "curadoria",
     "nota_chef": "Mira a laser no óleo antes de fritar: se passar de 180 °C, o óleo queima e a fritura fica pesada.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2307,7 +2330,7 @@
     "fonte": "curadoria",
     "nota_chef": "Máquina de cápsula com 15 bar: faça sempre um ciclo só com água antes do primeiro café do dia para limpar o bico e aquecer o sistema, que o espresso sai mais cremoso.",
     "keyword": "",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {
       "whatsapp": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540"
     },
@@ -2333,7 +2356,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2356,7 +2379,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2378,10 +2401,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "colher",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "kit churrasco",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2490",
@@ -2403,7 +2425,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2426,8 +2448,9 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2644",
@@ -2449,8 +2472,9 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2643",
@@ -2472,8 +2496,9 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2678",
@@ -2495,8 +2520,9 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2674",
@@ -2518,8 +2544,9 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2633",
@@ -2540,8 +2567,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "forma",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2565,7 +2592,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2588,7 +2615,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2611,7 +2638,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2634,7 +2661,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2657,7 +2684,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2679,8 +2706,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "panela antiaderente",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2703,8 +2730,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "panela antiaderente",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2727,10 +2754,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2459",
@@ -2751,10 +2777,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2456",
@@ -2775,10 +2800,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2457",
@@ -2799,10 +2823,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:1422",
@@ -2824,7 +2847,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2847,7 +2870,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -2869,8 +2892,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "forma",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2893,8 +2916,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "forma",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {},
     "numero": null
   },
@@ -2917,10 +2940,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2919",
@@ -2941,10 +2963,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2920",
@@ -2965,10 +2986,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2921",
@@ -2989,10 +3009,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2922",
@@ -3013,10 +3032,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2913",
@@ -3037,10 +3055,9 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {}
   },
   {
     "id": "lomadee:2914",
@@ -3061,56 +3078,36 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {},
-    "numero": null
-  },
-  {
-    "id": "lomadee:2529",
-    "plataforma": "lomadee",
-    "item_id": "2529",
-    "titulo": "Tampa para Pote Organizador 18L Natural em Silicone - Linha Hermetic Caps VEM",
-    "preco": 100.21,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 5.0,
-    "comissao_valor": 5.01,
-    "vendas": null,
-    "nota": null,
-    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/181344/2266_1.jpg?v=638998565016130000",
-    "link": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-18l-natural-hermetic-caps-vem/p",
-    "link_produto": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-18l-natural-hermetic-caps-vem/p",
-    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
-    "loja": "Loja parceira",
-    "fonte": "curadoria",
-    "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
-  },
-  {
-    "id": "lomadee:2528",
-    "plataforma": "lomadee",
-    "item_id": "2528",
-    "titulo": "Tampa para Pote Organizador 8L Natural em Silicone - Linha Hermetic Caps VEM",
-    "preco": 78.44,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 5.0,
-    "comissao_valor": 3.92,
-    "vendas": null,
-    "nota": null,
-    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/181339/2265_1.jpg?v=638998564795730000",
-    "link": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-8l-natural-hermetic-caps-vem/p",
-    "link_produto": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-8l-natural-hermetic-caps-vem/p",
-    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
-    "loja": "Loja parceira",
-    "fonte": "curadoria",
-    "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
-    "links": {}
+    "keyword": "tábua de frios",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
+    "links": {
+      "telegram": "https://lmdee.link/50iA1sr5uf7h",
+      "vitrine": "https://lmdee.link/50iA1sr5uf7h"
+    },
+    "copy": {
+      "titulo_curto": "Assadeira para Pão de Semolina",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Olha esse achado de cozinha.",
+        "produto": "Assadeira para Pão de Semolina.",
+        "dica": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    },
+    "numero": 10
   },
   {
     "id": "lomadee:2928",
@@ -3131,8 +3128,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "assadeira",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -3154,8 +3151,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "assadeira",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   },
   {
@@ -3177,8 +3174,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "luva térmica silicone",
-    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "keyword": "assadeira",
+    "coletado_em": "2026-12-08T08:49:25.983165-03:00",
     "links": {}
   }
 ]
