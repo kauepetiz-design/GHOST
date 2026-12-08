@@ -1,5 +1,25 @@
 [
   {
+    "numero": 99,
+    "titulo": "Balança Digital Cozinha 10kg Touch",
+    "preco": 21.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_934856-MLA115140922057_072026-F.webp",
+    "link": "https://www.mercadolivre.com.br/balanca-digital-cozinha-10kg-touch-alta-precisao-portatil-balanca-de-cozinha-profissional-para-pesar-alimentos-confeitaria-dieta-fitness-nutricional-eletronica-display-lcd-aco-inox-funcao-tara-davely/p/MLB61373269",
+    "atualizado": "08/12/2026 19:21"
+  },
+  {
+    "numero": 98,
+    "titulo": "Torradeira Electrolux Efficient ETS10",
+    "preco": 161.52,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/torradeira-eletrica-efficient-ets10-inox-preta-electrolux/p/MLB20524680",
+    "atualizado": "08/12/2026 19:21"
+  },
+  {
     "numero": 2,
     "titulo": "Processador triturador elétrico",
     "preco": 75.9,
@@ -578,25 +598,5 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-midfh4f9pmo677",
     "link": "https://lmdee.link/y5NLdHrs5M3h",
     "atualizado": "09/11/2026 18:25"
-  },
-  {
-    "numero": 56,
-    "titulo": "Pote Hermético Tritan 2L",
-    "preco": 88.63,
-    "preco_de": 126.62,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183237/104423_1.jpg?v=639173816360130000",
-    "link": "https://lmdee.link/o2NP4Fvy9M0Q",
-    "atualizado": "07/11/2026 13:50"
-  },
-  {
-    "numero": 36,
-    "titulo": "jogo de panelas 4 pecas antiaderente",
-    "preco": 99.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_606636-MLA96145806961_102025-AB.webp",
-    "link": "https://meli.la/1FLBssT",
-    "atualizado": "02/11/2026 04:38"
   }
 ]
