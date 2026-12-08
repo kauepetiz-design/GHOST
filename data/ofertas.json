@@ -46,7 +46,30 @@
       "whatsapp": "https://meli.la/1yERjVW",
       "telegram": "https://meli.la/1yERjVW"
     },
-    "numero": 3
+    "numero": 3,
+    "copy": {
+      "titulo_curto": "Cafeteira elétrica Electrolux inox",
+      "gancho": "Achado que vale cada centavo",
+      "dica_chef": "Filtro permanente é menos papel no lixo e menos gasto no mês. Café coado na hora tem muito mais aroma do que o que ficou parado na garrafa.",
+      "beneficios": [
+        "Nota 4,8 de quem comprou",
+        "100.000 vendidos",
+        "28% abaixo do preço cheio"
+      ],
+      "video": {
+        "gancho": "Achado que vale cada centavo.",
+        "produto": "Cafeteira elétrica Electrolux inox.",
+        "dica": "Filtro permanente é menos papel no lixo e menos gasto no mês."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur2:3558990979",
@@ -2041,6 +2064,256 @@
     "numero": null
   },
   {
+    "id": "mercadolivre:cur0:2924887039",
+    "plataforma": "mercadolivre",
+    "item_id": "cur0",
+    "titulo": "Balança Digital Cozinha 10kg Touch Alta Precisão Portátil Inox Davely",
+    "preco": 21.9,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 1.752,
+    "vendas": 50000,
+    "nota": 4.7,
+    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_934856-MLA115140922057_072026-F.webp",
+    "link": "https://www.mercadolivre.com.br/balanca-digital-cozinha-10kg-touch-alta-precisao-portatil-balanca-de-cozinha-profissional-para-pesar-alimentos-confeitaria-dieta-fitness-nutricional-eletronica-display-lcd-aco-inox-funcao-tara-davely/p/MLB61373269",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Pesa tudo antes de começar o serviço — farinha, sal, proteína — e usa a tara para zerar o bowl, porque no rush da cozinha quem mede no olho erra a ficha e perde padronização.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur1:2935359168",
+    "plataforma": "mercadolivre",
+    "item_id": "cur1",
+    "titulo": "Chaleira Elétrica Inox 1,8L 1500W Aquecimento Rápido Automática",
+    "preco": 35.61,
+    "preco_de": 59.9,
+    "desconto_pct": 41,
+    "comissao_pct": 12.0,
+    "comissao_valor": 2.8488,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": null,
+    "link": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-automatica-aquecimento-rapido/up/MLBU3841864602",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Ferve 1,7 L em poucos minutos: use água filtrada para não acumular calcário e limpe o filtro do bico toda semana.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur2:2056676135",
+    "plataforma": "mercadolivre",
+    "item_id": "cur2",
+    "titulo": "Sanduicheira e Grill Kian 2 em 1 Antiaderente 750W",
+    "preco": 65.9,
+    "preco_de": 69.9,
+    "desconto_pct": 6,
+    "comissao_pct": 12.0,
+    "comissao_valor": 5.272,
+    "vendas": null,
+    "nota": 4.9,
+    "imagem_url": "https://assets.pechinchou.com.br/media/img/products/25341614-db82-45ad-9533-9163b081db6d.jpg",
+    "link": "https://www.mercadolivre.com.br/sanduicheira-grill-2-em-1-preta-750w-preto-kian/p/MLB35277079",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Leve e barata para o lanche do dia a dia, mas as placas não são removíveis: limpe ainda morna com pano úmido e nunca mergulhe na água, senão o antiaderente descasca.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur3:3134256855",
+    "plataforma": "mercadolivre",
+    "item_id": "cur3",
+    "titulo": "Sanduicheira Mondial Master Grill S-20 Inox 750W",
+    "preco": 97.73,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 7.8184000000000005,
+    "vendas": 250000,
+    "nota": 4.8,
+    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_684525-MLU72639791707_112023-F.webp",
+    "link": "https://www.mercadolivre.com.br/sanduicheira-e-grill-mondial-master-grill-s-20-inox-750w/p/MLB22607777",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Clássico de 750 W com grelha dupla ondulada: pré-aqueça com a tampa fechada e não aperte o sanduíche antes da hora, senão o recheio escapa e gruda na chapa.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {
+      "whatsapp": "https://www.mercadolivre.com.br/sanduicheira-e-grill-mondial-master-grill-s-20-inox-750w/p/MLB22607777"
+    },
+    "numero": 96
+  },
+  {
+    "id": "mercadolivre:cur4:3211913577",
+    "plataforma": "mercadolivre",
+    "item_id": "cur4",
+    "titulo": "Mixer Britânia BMX400P 3 em 1 500W",
+    "preco": 129.85,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 10.388,
+    "vendas": null,
+    "nota": 4.9,
+    "imagem_url": null,
+    "link": "https://www.mercadolivre.com.br/mixer-britania-2-velocidades-turbo-400w-4-laminas-aco-inox/up/MLBU5596555521",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Haste de inox que vai direto na panela quente para sopas e molhos, mas respeite o limite de 30 segundos ligado com 1 minuto de pausa — mixer barato morre de superaquecimento.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur5:308227327",
+    "plataforma": "mercadolivre",
+    "item_id": "cur5",
+    "titulo": "Churrasqueira Elétrica Epsilon EPS-3091 2000W",
+    "preco": 78.9,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 6.312,
+    "vendas": null,
+    "nota": 4.7,
+    "imagem_url": null,
+    "link": "https://www.mercadolivre.com.br/churrasqueira-eletrica-portatil-de-mesa-grill-removivel/up/MLBU5014230289",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Grelha de mesa com 5 níveis de temperatura: use o nível alto para selar a carne e depois baixe para terminar o cozimento sem ressecar — e nunca ligue em tomada comum de 10 A, porque 2.000 W pedem tomada de 20 A.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur6:3955180683",
+    "plataforma": "mercadolivre",
+    "item_id": "cur6",
+    "titulo": "Grill Elgin Brunch Time 2 em 1 800W",
+    "preco": 57.81,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 4.6248000000000005,
+    "vendas": 100000,
+    "nota": 4.8,
+    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_994226-MLA116349421702_092026-F.webp",
+    "link": "https://www.mercadolivre.com.br/sanduicheira-elgin-brunch-time-2-em-1-grill-antiaderente-preta-800w/p/MLB40003787",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Grelha dupla para fazer dois sanduíches de uma vez: pré-aqueça bem e não aperte o pão antes da hora, senão o recheio escapa.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {
+      "whatsapp": "https://www.mercadolivre.com.br/sanduicheira-elgin-brunch-time-2-em-1-grill-antiaderente-preta-800w/p/MLB40003787"
+    },
+    "numero": 97
+  },
+  {
+    "id": "mercadolivre:cur7:1725836437",
+    "plataforma": "mercadolivre",
+    "item_id": "cur7",
+    "titulo": "Grill Philco PGR21PI Maxx Clean 1000W",
+    "preco": 99.9,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 7.992000000000001,
+    "vendas": 100000,
+    "nota": 4.9,
+    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_742609-MLA95694260070_102025-F.webp",
+    "link": "https://www.mercadolivre.com.br/grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco/p/MLB22852655",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Chapa com revestimento fácil de limpar: limpe ainda morna com pano úmido e nunca use esponja de aço no antiaderente.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {
+      "whatsapp": "https://www.mercadolivre.com.br/grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco/p/MLB22852655"
+    },
+    "numero": 95
+  },
+  {
+    "id": "mercadolivre:cur8:145021865",
+    "plataforma": "mercadolivre",
+    "item_id": "cur8",
+    "titulo": "Torradeira Electrolux Efficient ETS10 800W",
+    "preco": 161.52,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 12.921600000000002,
+    "vendas": null,
+    "nota": 4.9,
+    "imagem_url": null,
+    "link": "https://www.mercadolivre.com.br/torradeira-eletrica-efficient-ets10-inox-preta-electrolux/p/MLB20524680",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Oito níveis e função descongelar: para pão de forma do freezer, use descongelar antes de tostar, e limpe a bandeja de migalhas sempre — migalha acumulada é o que queima e dá gosto de queimado.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur9:3314693578",
+    "plataforma": "mercadolivre",
+    "item_id": "cur9",
+    "titulo": "Termômetro Infravermelho Brasiliana Tech Digital até 400°C com Laser",
+    "preco": 38.9,
+    "preco_de": 69.9,
+    "desconto_pct": 44,
+    "comissao_pct": 12.0,
+    "comissao_valor": 3.112,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://radardeofertas.mrhuboficial.com.br/assets/cache/ml/D_NQ_NP_733410-MLA109313488530_042026-F.jpg",
+    "link": "https://www.mercadolivre.com.br/termometro-infravermelho-brasiliana-tech-digital-para-culinaria-e-industrial-ate-400c-laser-cozinha-churrasco-fritura-forno-visor-lcd/p/MLB67710303",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Mira a laser no óleo antes de fritar: se passar de 180 °C, o óleo queima e a fritura fica pesada.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "mercadolivre:cur10:1560417503",
+    "plataforma": "mercadolivre",
+    "item_id": "cur10",
+    "titulo": "Cafeteira Espresso Três Corações Lov 15 bar",
+    "preco": 369.0,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 12.0,
+    "comissao_valor": 29.52,
+    "vendas": null,
+    "nota": 4.9,
+    "imagem_url": null,
+    "link": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540",
+    "loja": "Mercadolivre",
+    "fonte": "curadoria",
+    "nota_chef": "Máquina de cápsula com 15 bar: faça sempre um ciclo só com água antes do primeiro café do dia para limpar o bico e aquecer o sistema, que o espresso sai mais cremoso.",
+    "keyword": "",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {
+      "whatsapp": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540"
+    },
+    "numero": 94
+  },
+  {
     "id": "lomadee:2488",
     "plataforma": "lomadee",
     "item_id": "2488",
@@ -2060,7 +2333,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2083,7 +2356,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2105,9 +2378,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "colher",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2490",
@@ -2129,56 +2403,8 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
-  },
-  {
-    "id": "lomadee:2619",
-    "plataforma": "lomadee",
-    "item_id": "2619",
-    "titulo": "Luva Para Cabo De Panela 17,5cm Preta em Silicone - Linha Prepare VEM",
-    "preco": 19.99,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 5.0,
-    "comissao_valor": 1.0,
-    "vendas": null,
-    "nota": null,
-    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/179847/2251_1.jpg?v=638990729574770000",
-    "link": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-preta-vem/p",
-    "link_produto": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-preta-vem/p",
-    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
-    "loja": "Loja parceira",
-    "fonte": "curadoria",
-    "nota_chef": "",
-    "keyword": "panela antiaderente",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {},
-    "numero": null
-  },
-  {
-    "id": "lomadee:2620",
-    "plataforma": "lomadee",
-    "item_id": "2620",
-    "titulo": "Luva Para Cabo De Panela 17,5cm Laranja em Silicone - Linha Prepare VEM",
-    "preco": 55.17,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 5.0,
-    "comissao_valor": 2.76,
-    "vendas": null,
-    "nota": null,
-    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/179842/2253_1.jpg?v=638990729283130000",
-    "link": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-laranja-vem/p",
-    "link_produto": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-laranja-vem/p",
-    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
-    "loja": "Loja parceira",
-    "fonte": "curadoria",
-    "nota_chef": "",
-    "keyword": "panela antiaderente",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {},
-    "numero": null
   },
   {
     "id": "lomadee:2645",
@@ -2200,7 +2426,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2223,7 +2449,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2246,7 +2472,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2269,7 +2495,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2292,7 +2518,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2314,36 +2540,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {
-      "telegram": "https://lmdee.link/0ep2Ib7UXUHH",
-      "vitrine": "https://lmdee.link/0ep2Ib7UXUHH"
-    },
-    "copy": {
-      "titulo_curto": "Forma para Dadinho de Tapioca 35MM",
-      "gancho": "Isso aqui resolve um problema chato da cozinha",
-      "dica_chef": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde.",
-      "beneficios": [
-        "Bem avaliado por quem comprou",
-        "Muito procurado",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Cozinha de chef gastando pouco? Olha isso.",
-        "produto": "Forma para Dadinho de Tapioca 35MM.",
-        "dica": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    },
-    "numero": 67
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:1712",
@@ -2365,7 +2565,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2388,7 +2588,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2411,7 +2611,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2434,7 +2634,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2457,8 +2657,56 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
+  },
+  {
+    "id": "lomadee:2619",
+    "plataforma": "lomadee",
+    "item_id": "2619",
+    "titulo": "Luva Para Cabo De Panela 17,5cm Preta em Silicone - Linha Prepare VEM",
+    "preco": 19.99,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 1.0,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/179847/2251_1.jpg?v=638990729574770000",
+    "link": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-preta-vem/p",
+    "link_produto": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-preta-vem/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "lomadee:2620",
+    "plataforma": "lomadee",
+    "item_id": "2620",
+    "titulo": "Luva Para Cabo De Panela 17,5cm Laranja em Silicone - Linha Prepare VEM",
+    "preco": 55.17,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 2.76,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/179842/2253_1.jpg?v=638990729283130000",
+    "link": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-laranja-vem/p",
+    "link_produto": "https://www.mundovem.com.br/luva-para-cabo-de-panela-de-silicone-17-5cm-laranja-vem/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2458",
@@ -2479,9 +2727,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2459",
@@ -2502,9 +2751,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2456",
@@ -2525,9 +2775,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2457",
@@ -2548,9 +2799,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:1422",
@@ -2572,7 +2824,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2595,7 +2847,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
@@ -2617,9 +2869,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2666",
@@ -2640,9 +2893,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2918",
@@ -2663,9 +2917,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2919",
@@ -2686,9 +2941,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2920",
@@ -2709,9 +2965,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2921",
@@ -2732,9 +2989,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2922",
@@ -2755,9 +3013,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2913",
@@ -2778,36 +3037,10 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {
-      "threads": "https://lmdee.link/onrvruRIfenp",
-      "vitrine": "https://lmdee.link/onrvruRIfenp"
-    },
-    "copy": {
-      "titulo_curto": "Assadeira para Pão de Semolina",
-      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
-      "dica_chef": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde.",
-      "beneficios": [
-        "Bem avaliado por quem comprou",
-        "Muito procurado",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Olha esse achado de cozinha.",
-        "produto": "Assadeira para Pão de Semolina.",
-        "dica": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    },
-    "numero": 70
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
     "id": "lomadee:2914",
@@ -2828,343 +3061,124 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "tábua de frios",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {},
+    "numero": null
   },
   {
-    "id": "mercadolivre:cur0:2924887039",
-    "plataforma": "mercadolivre",
-    "item_id": "cur0",
-    "titulo": "Balança Digital Cozinha 10kg Touch Alta Precisão Portátil Inox Davely",
-    "preco": 21.9,
+    "id": "lomadee:2529",
+    "plataforma": "lomadee",
+    "item_id": "2529",
+    "titulo": "Tampa para Pote Organizador 18L Natural em Silicone - Linha Hermetic Caps VEM",
+    "preco": 100.21,
     "preco_de": null,
     "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 1.752,
-    "vendas": 50000,
-    "nota": 4.7,
-    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_934856-MLA115140922057_072026-F.webp",
-    "link": "https://www.mercadolivre.com.br/balanca-digital-cozinha-10kg-touch-alta-precisao-portatil-balanca-de-cozinha-profissional-para-pesar-alimentos-confeitaria-dieta-fitness-nutricional-eletronica-display-lcd-aco-inox-funcao-tara-davely/p/MLB61373269",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Pesa tudo antes de começar o serviço — farinha, sal, proteína — e usa a tara para zerar o bowl, porque no rush da cozinha quem mede no olho erra a ficha e perde padronização.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
-  },
-  {
-    "id": "mercadolivre:cur1:2935359168",
-    "plataforma": "mercadolivre",
-    "item_id": "cur1",
-    "titulo": "Chaleira Elétrica Inox 1,8L 1500W Aquecimento Rápido Automática",
-    "preco": 35.61,
-    "preco_de": 59.9,
-    "desconto_pct": 41,
-    "comissao_pct": 12.0,
-    "comissao_valor": 2.8488,
+    "comissao_pct": 5.0,
+    "comissao_valor": 5.01,
     "vendas": null,
     "nota": null,
-    "imagem_url": null,
-    "link": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-automatica-aquecimento-rapido/up/MLBU3841864602",
-    "loja": "Mercadolivre",
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/181344/2266_1.jpg?v=638998565016130000",
+    "link": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-18l-natural-hermetic-caps-vem/p",
+    "link_produto": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-18l-natural-hermetic-caps-vem/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
     "fonte": "curadoria",
-    "nota_chef": "Ferve 1,7 L em poucos minutos: use água filtrada para não acumular calcário e limpe o filtro do bico toda semana.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
-    "id": "mercadolivre:cur2:2056676135",
-    "plataforma": "mercadolivre",
-    "item_id": "cur2",
-    "titulo": "Sanduicheira e Grill Kian 2 em 1 Antiaderente 750W",
-    "preco": 65.9,
-    "preco_de": 69.9,
-    "desconto_pct": 6,
-    "comissao_pct": 12.0,
-    "comissao_valor": 5.272,
-    "vendas": null,
-    "nota": 4.9,
-    "imagem_url": "https://assets.pechinchou.com.br/media/img/products/25341614-db82-45ad-9533-9163b081db6d.jpg",
-    "link": "https://www.mercadolivre.com.br/sanduicheira-grill-2-em-1-preta-750w-preto-kian/p/MLB35277079",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Leve e barata para o lanche do dia a dia, mas as placas não são removíveis: limpe ainda morna com pano úmido e nunca mergulhe na água, senão o antiaderente descasca.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
-  },
-  {
-    "id": "mercadolivre:cur3:3134256855",
-    "plataforma": "mercadolivre",
-    "item_id": "cur3",
-    "titulo": "Sanduicheira Mondial Master Grill S-20 Inox 750W",
-    "preco": 97.73,
+    "id": "lomadee:2528",
+    "plataforma": "lomadee",
+    "item_id": "2528",
+    "titulo": "Tampa para Pote Organizador 8L Natural em Silicone - Linha Hermetic Caps VEM",
+    "preco": 78.44,
     "preco_de": null,
     "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 7.8184000000000005,
-    "vendas": 250000,
-    "nota": 4.8,
-    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_684525-MLU72639791707_112023-F.webp",
-    "link": "https://www.mercadolivre.com.br/sanduicheira-e-grill-mondial-master-grill-s-20-inox-750w/p/MLB22607777",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Clássico de 750 W com grelha dupla ondulada: pré-aqueça com a tampa fechada e não aperte o sanduíche antes da hora, senão o recheio escapa e gruda na chapa.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {
-      "whatsapp": "https://www.mercadolivre.com.br/sanduicheira-e-grill-mondial-master-grill-s-20-inox-750w/p/MLB22607777"
-    },
-    "numero": 96,
-    "copy": {
-      "titulo_curto": "Sanduicheira Mondial Master Grill",
-      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
-      "dica_chef": "Clássico de 750 W com grelha dupla ondulada: pré-aqueça com a tampa fechada e não aperte o sanduíche antes da hora, senão o recheio escapa e gruda na chapa.",
-      "beneficios": [
-        "Nota 4,8 de quem comprou",
-        "250.000 vendidos",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Parece bobo, mas muda a rotina na cozinha.",
-        "produto": "Sanduicheira Mondial Master Grill.",
-        "dica": "Clássico de 750 W com grelha dupla ondulada: pré-aqueça com a tampa fechada e não aperte o sanduíche."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    }
-  },
-  {
-    "id": "mercadolivre:cur4:3211913577",
-    "plataforma": "mercadolivre",
-    "item_id": "cur4",
-    "titulo": "Mixer Britânia BMX400P 3 em 1 500W",
-    "preco": 129.85,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 10.388,
-    "vendas": null,
-    "nota": 4.9,
-    "imagem_url": null,
-    "link": "https://www.mercadolivre.com.br/mixer-britania-2-velocidades-turbo-400w-4-laminas-aco-inox/up/MLBU5596555521",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Haste de inox que vai direto na panela quente para sopas e molhos, mas respeite o limite de 30 segundos ligado com 1 minuto de pausa — mixer barato morre de superaquecimento.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
-  },
-  {
-    "id": "mercadolivre:cur5:308227327",
-    "plataforma": "mercadolivre",
-    "item_id": "cur5",
-    "titulo": "Churrasqueira Elétrica Epsilon EPS-3091 2000W",
-    "preco": 78.9,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 6.312,
-    "vendas": null,
-    "nota": 4.7,
-    "imagem_url": null,
-    "link": "https://www.mercadolivre.com.br/churrasqueira-eletrica-portatil-de-mesa-grill-removivel/up/MLBU5014230289",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Grelha de mesa com 5 níveis de temperatura: use o nível alto para selar a carne e depois baixe para terminar o cozimento sem ressecar — e nunca ligue em tomada comum de 10 A, porque 2.000 W pedem tomada de 20 A.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
-  },
-  {
-    "id": "mercadolivre:cur6:3955180683",
-    "plataforma": "mercadolivre",
-    "item_id": "cur6",
-    "titulo": "Grill Elgin Brunch Time 2 em 1 800W",
-    "preco": 57.81,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 4.6248000000000005,
-    "vendas": 100000,
-    "nota": 4.8,
-    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_994226-MLA116349421702_092026-F.webp",
-    "link": "https://www.mercadolivre.com.br/sanduicheira-elgin-brunch-time-2-em-1-grill-antiaderente-preta-800w/p/MLB40003787",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Grelha dupla para fazer dois sanduíches de uma vez: pré-aqueça bem e não aperte o pão antes da hora, senão o recheio escapa.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {
-      "whatsapp": "https://www.mercadolivre.com.br/sanduicheira-elgin-brunch-time-2-em-1-grill-antiaderente-preta-800w/p/MLB40003787"
-    },
-    "numero": 97,
-    "copy": {
-      "titulo_curto": "Grill Elgin Brunch Time 2 em 1 800W",
-      "gancho": "Achado que vale cada centavo",
-      "dica_chef": "Grelha dupla para fazer dois sanduíches de uma vez: pré-aqueça bem e não aperte o pão antes da hora, senão o recheio escapa.",
-      "beneficios": [
-        "Nota 4,8 de quem comprou",
-        "100.000 vendidos",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Parece bobo, mas muda a rotina na cozinha.",
-        "produto": "Grill Elgin Brunch Time 2 em 1 800W.",
-        "dica": "Grelha dupla para fazer dois sanduíches de uma vez."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    }
-  },
-  {
-    "id": "mercadolivre:cur7:1725836437",
-    "plataforma": "mercadolivre",
-    "item_id": "cur7",
-    "titulo": "Grill Philco PGR21PI Maxx Clean 1000W",
-    "preco": 99.9,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 7.992000000000001,
-    "vendas": 100000,
-    "nota": 4.9,
-    "imagem_url": "https://http2.mlstatic.com/D_NQ_NP_2X_742609-MLA95694260070_102025-F.webp",
-    "link": "https://www.mercadolivre.com.br/grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco/p/MLB22852655",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Chapa com revestimento fácil de limpar: limpe ainda morna com pano úmido e nunca use esponja de aço no antiaderente.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {
-      "whatsapp": "https://www.mercadolivre.com.br/grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco/p/MLB22852655"
-    },
-    "numero": 95,
-    "copy": {
-      "titulo_curto": "Grill Philco PGR21PI Maxx Clean 1000W",
-      "gancho": "Cozinha de chef gastando pouco",
-      "dica_chef": "Chapa com revestimento fácil de limpar: limpe ainda morna com pano úmido e nunca use esponja de aço no antiaderente.",
-      "beneficios": [
-        "Nota 4,9 de quem comprou",
-        "100.000 vendidos",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Achado que vale cada centavo.",
-        "produto": "Grill Philco PGR21PI Maxx Clean 1000W.",
-        "dica": "Chapa com revestimento fácil de limpar: limpe ainda morna com pano úmido e nunca use esponja de aço no antiaderente."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    }
-  },
-  {
-    "id": "mercadolivre:cur8:145021865",
-    "plataforma": "mercadolivre",
-    "item_id": "cur8",
-    "titulo": "Torradeira Electrolux Efficient ETS10 800W",
-    "preco": 161.52,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 12.921600000000002,
-    "vendas": null,
-    "nota": 4.9,
-    "imagem_url": null,
-    "link": "https://www.mercadolivre.com.br/torradeira-eletrica-efficient-ets10-inox-preta-electrolux/p/MLB20524680",
-    "loja": "Mercadolivre",
-    "fonte": "curadoria",
-    "nota_chef": "Oito níveis e função descongelar: para pão de forma do freezer, use descongelar antes de tostar, e limpe a bandeja de migalhas sempre — migalha acumulada é o que queima e dá gosto de queimado.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {}
-  },
-  {
-    "id": "mercadolivre:cur9:3314693578",
-    "plataforma": "mercadolivre",
-    "item_id": "cur9",
-    "titulo": "Termômetro Infravermelho Brasiliana Tech Digital até 400°C com Laser",
-    "preco": 38.9,
-    "preco_de": 69.9,
-    "desconto_pct": 44,
-    "comissao_pct": 12.0,
-    "comissao_valor": 3.112,
+    "comissao_pct": 5.0,
+    "comissao_valor": 3.92,
     "vendas": null,
     "nota": null,
-    "imagem_url": "https://radardeofertas.mrhuboficial.com.br/assets/cache/ml/D_NQ_NP_733410-MLA109313488530_042026-F.jpg",
-    "link": "https://www.mercadolivre.com.br/termometro-infravermelho-brasiliana-tech-digital-para-culinaria-e-industrial-ate-400c-laser-cozinha-churrasco-fritura-forno-visor-lcd/p/MLB67710303",
-    "loja": "Mercadolivre",
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/181339/2265_1.jpg?v=638998564795730000",
+    "link": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-8l-natural-hermetic-caps-vem/p",
+    "link_produto": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-8l-natural-hermetic-caps-vem/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
     "fonte": "curadoria",
-    "nota_chef": "Mira a laser no óleo antes de fritar: se passar de 180 °C, o óleo queima e a fritura fica pesada.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
     "links": {}
   },
   {
-    "id": "mercadolivre:cur10:1560417503",
-    "plataforma": "mercadolivre",
-    "item_id": "cur10",
-    "titulo": "Cafeteira Espresso Três Corações Lov 15 bar",
-    "preco": 369.0,
+    "id": "lomadee:2928",
+    "plataforma": "lomadee",
+    "item_id": "2928",
+    "titulo": "Assadeira Smart para Pão Francês 32x53cm Preta com 3 Tiras em Silicone - Linha Pró Chef Silpró",
+    "preco": 180.0,
     "preco_de": null,
     "desconto_pct": 0,
-    "comissao_pct": 12.0,
-    "comissao_valor": 29.52,
+    "comissao_pct": 5.0,
+    "comissao_valor": 9.0,
     "vendas": null,
-    "nota": 4.9,
-    "imagem_url": null,
-    "link": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540",
-    "loja": "Mercadolivre",
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
+    "link": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-32x53cm-preta-com-3-tiras-em-silicone---linha-pro-chef-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-32x53cm-preta-com-3-tiras-em-silicone---linha-pro-chef-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
     "fonte": "curadoria",
-    "nota_chef": "Máquina de cápsula com 15 bar: faça sempre um ciclo só com água antes do primeiro café do dia para limpar o bico e aquecer o sistema, que o espresso sai mais cremoso.",
-    "keyword": "",
-    "coletado_em": "2026-12-07T21:27:15.378697-03:00",
-    "links": {
-      "whatsapp": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540"
-    },
-    "numero": 94,
-    "copy": {
-      "titulo_curto": "Cafeteira Espresso Três Corações Lov",
-      "gancho": "Achado que vale cada centavo",
-      "dica_chef": "Máquina de cápsula com 15 bar: faça sempre um ciclo só com água antes do primeiro café do dia para limpar o bico e aquecer o sistema, que o espresso sai mais cremoso.",
-      "beneficios": [
-        "Nota 4,9 de quem comprou",
-        "Muito procurado",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Olha esse achado de cozinha.",
-        "produto": "Cafeteira Espresso Três Corações Lov.",
-        "dica": "Máquina de cápsula com 15 bar: faça sempre um ciclo só com água antes do primeiro café do."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    }
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {}
+  },
+  {
+    "id": "lomadee:2907",
+    "plataforma": "lomadee",
+    "item_id": "2907",
+    "titulo": "Assadeira Smart para Pão Francês 58x70cm Preta com 5 Tiras em Silicone - Linha Pró Chef Silpró",
+    "preco": 350.0,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 17.5,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
+    "link": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-58x70-5-tiras-preta-em-silicone-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-58x70-5-tiras-preta-em-silicone-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {}
+  },
+  {
+    "id": "lomadee:2906",
+    "plataforma": "lomadee",
+    "item_id": "2906",
+    "titulo": "Assadeira Smart para Pão Francês 40x60cm Preta com 5 Tiras em Silicone - Linha Pró Chef Silpró",
+    "preco": 350.0,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 17.5,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183398/104355_1.jpg?v=639201620042430000",
+    "link": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-40x60-5-tiras-preta-em-silicone-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-40x60-5-tiras-preta-em-silicone-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "luva térmica silicone",
+    "coletado_em": "2026-12-07T23:29:20.670654-03:00",
+    "links": {}
   }
 ]
