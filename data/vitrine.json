@@ -1,5 +1,25 @@
 [
   {
+    "numero": 94,
+    "titulo": "Cafeteira Espresso Três Corações Lov",
+    "preco": 369.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540",
+    "atualizado": "09/12/2026 04:37"
+  },
+  {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "09/12/2026 04:37"
+  },
+  {
     "numero": 68,
     "titulo": "Forma para Dadinho de Tapioca 35mm",
     "preco": 302.17,
@@ -578,25 +598,5 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mlyavwtyha80d8",
     "link": "https://lmdee.link/yOwGMs1z3ZOj",
     "atualizado": "09/11/2026 19:41"
-  },
-  {
-    "numero": 60,
-    "titulo": "calha organizadora de inox 3 módulos",
-    "preco": 274.9,
-    "preco_de": 625.9,
-    "plataforma": "lomadee",
-    "imagem": "https://cf.shopee.com.br/file/e35e6c51ae2fa8db61f9e15ef30ab165",
-    "link": "https://lmdee.link/AV7O676lNm7B",
-    "atualizado": "09/11/2026 18:25"
-  },
-  {
-    "numero": 59,
-    "titulo": "Kit Cozinha Armario e Balcao",
-    "preco": 349.99,
-    "preco_de": 609.98,
-    "plataforma": "lomadee",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-midfh4f9pmo677",
-    "link": "https://lmdee.link/y5NLdHrs5M3h",
-    "atualizado": "09/11/2026 18:25"
   }
 ]
