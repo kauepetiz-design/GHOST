@@ -6967,5 +6967,14 @@
     "numero": 107,
     "titulo": "Seladora a Vácuo Electrolux VCELUX01-20 Portátil",
     "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur4:3104324610",
+    "canal": "threads",
+    "quando": "2026-12-09T22:26:32.597557-03:00",
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W 5 Temperaturas",
+    "plataforma": "mercadolivre",
+    "post_id": "18149751256588406"
   }
 ]
