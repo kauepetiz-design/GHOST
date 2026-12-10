@@ -304,7 +304,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -326,35 +326,12 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {
       "telegram": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
       "vitrine": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799"
     },
-    "numero": 105,
-    "copy": {
-      "titulo_curto": "Panela de Pressão Elétrica Digital",
-      "gancho": "O item que eu mais uso na cozinha do restaurante",
-      "dica_chef": "Na cozinha profissional, ferramenta certa economiza tempo todo dia. Esse é daqueles que você usa mais do que imagina.",
-      "beneficios": [
-        "Nota 4,9 de quem comprou",
-        "Muito procurado",
-        "Preço justo pelo que entrega"
-      ],
-      "video": {
-        "gancho": "Olha esse achado de cozinha.",
-        "produto": "Panela de Pressão Elétrica Digital.",
-        "dica": "Na cozinha profissional, ferramenta certa economiza tempo todo dia."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    }
+    "numero": 105
   },
   {
     "id": "mercadolivre:cur2:740331487",
@@ -374,7 +351,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -396,7 +373,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -418,9 +395,35 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
-    "links": {},
-    "numero": null
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {
+      "threads": "https://www.mercadolivre.com.br/p/MLB6809819462",
+      "vitrine": "https://www.mercadolivre.com.br/p/MLB6809819462"
+    },
+    "numero": 108,
+    "copy": {
+      "titulo_curto": "Máquina de Waffle Philco PWM04A 1200W",
+      "gancho": "Cozinha de chef gastando pouco",
+      "dica_chef": "Na cozinha profissional, ferramenta certa economiza tempo todo dia. Esse é daqueles que você usa mais do que imagina.",
+      "beneficios": [
+        "Nota 4,9 de quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Achado que vale cada centavo.",
+        "produto": "Máquina de Waffle Philco PWM04A 1200W.",
+        "dica": "Na cozinha profissional, ferramenta certa economiza tempo todo dia."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur5:4188640996",
@@ -440,7 +443,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -462,7 +465,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -484,7 +487,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -506,9 +509,35 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
-    "links": {},
-    "numero": null
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {
+      "telegram": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+      "vitrine": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683"
+    },
+    "numero": 107,
+    "copy": {
+      "titulo_curto": "Seladora a Vácuo Electrolux",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Na cozinha profissional, ferramenta certa economiza tempo todo dia. Esse é daqueles que você usa mais do que imagina.",
+      "beneficios": [
+        "Nota 4,8 de quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Cozinha de chef gastando pouco? Olha isso.",
+        "produto": "Seladora a Vácuo Electrolux.",
+        "dica": "Na cozinha profissional, ferramenta certa economiza tempo todo dia."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "mercadolivre:cur9:2640420059",
@@ -528,7 +557,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {
       "telegram": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
       "vitrine": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635"
@@ -553,7 +582,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -575,7 +604,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -597,7 +626,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -619,7 +648,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -641,7 +670,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -663,7 +692,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -685,7 +714,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -707,35 +736,12 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {
       "threads": "https://www.mercadolivre.com.br/air-fryer-oven-philco-16l-digital-com-visor-paf16c/p/MLB66895633",
       "vitrine": "https://www.mercadolivre.com.br/air-fryer-oven-philco-16l-digital-com-visor-paf16c/p/MLB66895633"
     },
-    "numero": 106,
-    "copy": {
-      "titulo_curto": "Air Fryer Forno Philco PAF16C 16L",
-      "gancho": "O item que eu mais uso na cozinha do restaurante",
-      "dica_chef": "Não lote o cesto: o ar precisa circular para dourar. Chacoalhe na metade do tempo.",
-      "beneficios": [
-        "Bem avaliado por quem comprou",
-        "Muito procurado",
-        "33% abaixo do preço cheio"
-      ],
-      "video": {
-        "gancho": "Olha esse achado de cozinha.",
-        "produto": "Air Fryer Forno Philco PAF16C 16L.",
-        "dica": "Não lote o cesto: o ar precisa circular para dourar."
-      },
-      "hashtags": [
-        "achadinhos",
-        "cozinha",
-        "dicasdecozinha",
-        "utilidadesdomesticas",
-        "achadinhosshopee"
-      ],
-      "origem": "template"
-    }
+    "numero": 106
   },
   {
     "id": "lomadee:2488",
@@ -757,7 +763,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -780,7 +786,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -803,7 +809,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -826,7 +832,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -849,7 +855,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "kit churrasco",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -872,7 +878,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -895,7 +901,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -918,7 +924,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -941,7 +947,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -964,7 +970,7 @@
     "fonte": "curadoria",
     "nota_chef": "",
     "keyword": "tábua de frios",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {}
   },
   {
@@ -986,8 +992,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1010,8 +1016,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1034,8 +1040,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1058,8 +1064,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1082,8 +1088,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1106,8 +1112,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1130,8 +1136,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1154,8 +1160,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1178,8 +1184,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1202,8 +1208,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1226,8 +1232,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1250,8 +1256,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1274,8 +1280,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1298,8 +1304,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1322,8 +1328,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1346,8 +1352,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1370,32 +1376,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
-    "links": {},
-    "numero": null
-  },
-  {
-    "id": "lomadee:2921",
-    "plataforma": "lomadee",
-    "item_id": "2921",
-    "titulo": "Esteira para Assadeira de Pão Francês 80x8,5cm Preta em Silicone - Linha Pró Chef Silpró",
-    "preco": 64.75,
-    "preco_de": null,
-    "desconto_pct": 0,
-    "comissao_pct": 5.0,
-    "comissao_valor": 3.24,
-    "vendas": null,
-    "nota": null,
-    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183518/104456_1.jpg?v=639226585732770000",
-    "link": "https://www.mundovem.com.br/esteira-para-assadeira-de-pao-frances-80x8cm-preta-em-silicone-silpro/p",
-    "link_produto": "https://www.mundovem.com.br/esteira-para-assadeira-de-pao-frances-80x8cm-preta-em-silicone-silpro/p",
-    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
-    "loja": "Loja parceira",
-    "fonte": "curadoria",
-    "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1418,8 +1400,32 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {},
+    "numero": null
+  },
+  {
+    "id": "lomadee:2921",
+    "plataforma": "lomadee",
+    "item_id": "2921",
+    "titulo": "Esteira para Assadeira de Pão Francês 80x8,5cm Preta em Silicone - Linha Pró Chef Silpró",
+    "preco": 64.75,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 3.24,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183518/104456_1.jpg?v=639226585732770000",
+    "link": "https://www.mundovem.com.br/esteira-para-assadeira-de-pao-frances-80x8cm-preta-em-silicone-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/esteira-para-assadeira-de-pao-frances-80x8cm-preta-em-silicone-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1442,8 +1448,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1466,8 +1472,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1490,8 +1496,8 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
   },
@@ -1514,9 +1520,124 @@
     "loja": "Loja parceira",
     "fonte": "curadoria",
     "nota_chef": "",
-    "keyword": "fatiador de legumes",
-    "coletado_em": "2026-12-09T09:39:33.093252-03:00",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
     "links": {},
     "numero": null
+  },
+  {
+    "id": "lomadee:2529",
+    "plataforma": "lomadee",
+    "item_id": "2529",
+    "titulo": "Tampa para Pote Organizador 18L Natural em Silicone - Linha Hermetic Caps VEM",
+    "preco": 100.21,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 5.01,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/181344/2266_1.jpg?v=638998565016130000",
+    "link": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-18l-natural-hermetic-caps-vem/p",
+    "link_produto": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-18l-natural-hermetic-caps-vem/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {}
+  },
+  {
+    "id": "lomadee:2528",
+    "plataforma": "lomadee",
+    "item_id": "2528",
+    "titulo": "Tampa para Pote Organizador 8L Natural em Silicone - Linha Hermetic Caps VEM",
+    "preco": 78.44,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 3.92,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/181339/2265_1.jpg?v=638998564795730000",
+    "link": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-8l-natural-hermetic-caps-vem/p",
+    "link_produto": "https://www.mundovem.com.br/tampa-silicone-pote-organizador-8l-natural-hermetic-caps-vem/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {}
+  },
+  {
+    "id": "lomadee:2928",
+    "plataforma": "lomadee",
+    "item_id": "2928",
+    "titulo": "Assadeira Smart para Pão Francês 32x53cm Preta com 3 Tiras em Silicone - Linha Pró Chef Silpró",
+    "preco": 180.0,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 9.0,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
+    "link": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-32x53cm-preta-com-3-tiras-em-silicone---linha-pro-chef-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-32x53cm-preta-com-3-tiras-em-silicone---linha-pro-chef-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {}
+  },
+  {
+    "id": "lomadee:2907",
+    "plataforma": "lomadee",
+    "item_id": "2907",
+    "titulo": "Assadeira Smart para Pão Francês 58x70cm Preta com 5 Tiras em Silicone - Linha Pró Chef Silpró",
+    "preco": 350.0,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 17.5,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
+    "link": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-58x70-5-tiras-preta-em-silicone-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-58x70-5-tiras-preta-em-silicone-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {}
+  },
+  {
+    "id": "lomadee:2906",
+    "plataforma": "lomadee",
+    "item_id": "2906",
+    "titulo": "Assadeira Smart para Pão Francês 40x60cm Preta com 5 Tiras em Silicone - Linha Pró Chef Silpró",
+    "preco": 350.0,
+    "preco_de": null,
+    "desconto_pct": 0,
+    "comissao_pct": 5.0,
+    "comissao_valor": 17.5,
+    "vendas": null,
+    "nota": null,
+    "imagem_url": "https://vemplast.vteximg.com.br/arquivos/ids/183398/104355_1.jpg?v=639201620042430000",
+    "link": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-40x60-5-tiras-preta-em-silicone-silpro/p",
+    "link_produto": "https://www.mundovem.com.br/assadeira-smart-para-pao-frances-40x60-5-tiras-preta-em-silicone-silpro/p",
+    "organization_id": "4395b3b8-8d26-4bd3-ab4f-554e39a40ac1",
+    "loja": "Loja parceira",
+    "fonte": "curadoria",
+    "nota_chef": "",
+    "keyword": "espátula de silicone",
+    "coletado_em": "2026-12-09T22:25:35.226262-03:00",
+    "links": {}
   }
 ]
