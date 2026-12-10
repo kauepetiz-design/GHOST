@@ -1,5 +1,25 @@
 [
   {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "10/12/2026 12:18"
+  },
+  {
+    "numero": 106,
+    "titulo": "Air Fryer Forno Philco PAF16C 16L",
+    "preco": 416.13,
+    "preco_de": 623.96,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/air-fryer-oven-philco-16l-digital-com-visor-paf16c/p/MLB66895633",
+    "atualizado": "10/12/2026 12:18"
+  },
+  {
     "numero": 108,
     "titulo": "Máquina de Waffle Philco PWM04A 1200W",
     "preco": 239.0,
@@ -18,26 +38,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
     "atualizado": "09/12/2026 22:25"
-  },
-  {
-    "numero": 106,
-    "titulo": "Air Fryer Forno Philco PAF16C 16L",
-    "preco": 416.13,
-    "preco_de": 623.96,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/air-fryer-oven-philco-16l-digital-com-visor-paf16c/p/MLB66895633",
-    "atualizado": "09/12/2026 09:39"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "09/12/2026 09:39"
   },
   {
     "numero": 94,
