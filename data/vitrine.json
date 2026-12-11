@@ -1,5 +1,15 @@
 [
   {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "11/12/2026 12:41"
+  },
+  {
     "numero": 108,
     "titulo": "Máquina de Waffle Philco PWM04A 1200W",
     "preco": 239.0,
@@ -47,16 +57,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/MLB18572540",
-    "atualizado": "09/12/2026 04:37"
-  },
-  {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
     "atualizado": "09/12/2026 04:37"
   },
   {
