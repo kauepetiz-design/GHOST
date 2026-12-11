@@ -7024,5 +7024,13 @@
     "numero": 106,
     "titulo": "Air Fryer Forno Philco PAF16C 16L Digital",
     "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur4:3104324610",
+    "canal": "telegram",
+    "quando": "2026-12-11T01:19:46.599810-03:00",
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W 5 Temperaturas",
+    "plataforma": "mercadolivre"
   }
 ]

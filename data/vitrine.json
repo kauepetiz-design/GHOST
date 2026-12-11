@@ -1,5 +1,15 @@
 [
   {
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
+    "preco": 239.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
+    "atualizado": "11/12/2026 01:19"
+  },
+  {
     "numero": 105,
     "titulo": "Panela de Pressão Elétrica Digital",
     "preco": 380.56,
@@ -18,16 +28,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/air-fryer-oven-philco-16l-digital-com-visor-paf16c/p/MLB66895633",
     "atualizado": "10/12/2026 12:18"
-  },
-  {
-    "numero": 108,
-    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
-    "preco": 239.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
-    "atualizado": "09/12/2026 22:25"
   },
   {
     "numero": 107,
