@@ -1,5 +1,15 @@
 [
   {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "12/12/2026 12:02"
+  },
+  {
     "numero": 68,
     "titulo": "Forma para Dadinho de Tapioca 35mm",
     "preco": 302.17,
@@ -8,16 +18,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178238/Generated-Image-September-11-2025---5_45PM.png?v=638983838803600000",
     "link": "https://lmdee.link/rTiEKLlG4GYP",
     "atualizado": "12/12/2026 01:06"
-  },
-  {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
-    "atualizado": "11/12/2026 13:18"
   },
   {
     "numero": 109,
