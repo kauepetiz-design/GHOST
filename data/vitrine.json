@@ -1,5 +1,25 @@
 [
   {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "12/12/2026 12:32"
+  },
+  {
+    "numero": 85,
+    "titulo": "Tábua Retangular com 3 Ramequins",
+    "preco": 163.6,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/181932/104205_1.jpg?v=639002070324100000",
+    "link": "https://lmdee.link/1a96Q69pbnjY",
+    "atualizado": "12/12/2026 12:32"
+  },
+  {
     "numero": 104,
     "titulo": "Cafeteira Espresso de Cápsula",
     "preco": 558.83,
@@ -38,16 +58,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
     "atualizado": "11/12/2026 01:19"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "10/12/2026 12:18"
   },
   {
     "numero": 106,
@@ -207,16 +217,6 @@
     "plataforma": "mercadolivre",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_876522-MLA99990720373_112025-AB.webp",
     "link": "https://meli.la/1H1Mogs",
-    "atualizado": "06/12/2026 17:51"
-  },
-  {
-    "numero": 85,
-    "titulo": "Tábua Retangular com 3 Ramequins",
-    "preco": 163.6,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/181932/104205_1.jpg?v=639002070324100000",
-    "link": "https://lmdee.link/1a96Q69pbnjY",
     "atualizado": "06/12/2026 17:51"
   },
   {
