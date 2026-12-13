@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -61,11 +61,22 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase && git push -q && break || sleep 5; done
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
+          include-hidden-files: true   # mantém o docs/.nojekyll, como na v3
+
+      # O deploy às vezes não acha o pacote que acabou de subir ("No artifacts named github-pages").
+      # Se a 1ª tentativa falhar, espera 30 s e tenta de novo antes de desistir.
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Esperar antes da 2ª tentativa de deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
 
       - name: Publicar fila (Instagram / Threads)
         run: python -m ghost.run fila
