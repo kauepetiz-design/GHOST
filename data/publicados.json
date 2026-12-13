@@ -7162,5 +7162,14 @@
     "numero": 110,
     "titulo": "Forno Elétrico de Bancada Philco 46 Litros PFE46B 1500W",
     "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur8:2636594325",
+    "canal": "threads",
+    "quando": "2026-12-12T23:46:57.489074-03:00",
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux VCELUX01-20 Portátil",
+    "plataforma": "mercadolivre",
+    "post_id": "17923972296466258"
   }
 ]
