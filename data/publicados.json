@@ -7245,5 +7245,37 @@
     "titulo": "Cafeteira Espresso de Cápsula Nespresso Essenza Mini C30 19 bar",
     "plataforma": "mercadolivre",
     "post_id": "18161348452456216"
+  },
+  {
+    "id": "lomadee:2906",
+    "canal": "whatsapp",
+    "quando": "2026-12-13T23:35:37.900077-03:00",
+    "numero": 79,
+    "titulo": "Assadeira Smart para Pão Francês 40x60cm Preta com 5 Tiras em Silicone - Linha Pró Chef Si",
+    "plataforma": "lomadee"
+  },
+  {
+    "id": "lomadee:2633",
+    "canal": "whatsapp",
+    "quando": "2026-12-13T23:35:37.907369-03:00",
+    "numero": 67,
+    "titulo": "Forma para Dadinho de Tapioca 35MM Preta em Silicone",
+    "plataforma": "lomadee"
+  },
+  {
+    "id": "mercadolivre:cur15:3872243561",
+    "canal": "whatsapp",
+    "quando": "2026-12-13T23:35:37.914433-03:00",
+    "numero": 120,
+    "titulo": "Cafeteira Prensa Francesa 600 ml Coisas de Casinha Vidro e Inox",
+    "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur14:1596855870",
+    "canal": "whatsapp",
+    "quando": "2026-12-13T23:35:37.922082-03:00",
+    "numero": 121,
+    "titulo": "Termômetro Digital Culinário Espeto Vonder TVD 300",
+    "plataforma": "mercadolivre"
   }
 ]
