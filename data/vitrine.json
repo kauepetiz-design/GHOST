@@ -1,5 +1,25 @@
 [
   {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "13/12/2026 23:25"
+  },
+  {
+    "numero": 78,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 180.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
+    "link": "https://lmdee.link/mCTPlwABm0Bg",
+    "atualizado": "13/12/2026 23:25"
+  },
+  {
     "numero": 10,
     "titulo": "Assadeira para Pão de Semolina",
     "preco": 265.17,
@@ -58,16 +78,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/181932/104205_1.jpg?v=639002070324100000",
     "link": "https://lmdee.link/1a96Q69pbnjY",
     "atualizado": "12/12/2026 12:32"
-  },
-  {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
-    "atualizado": "12/12/2026 12:02"
   },
   {
     "numero": 68,
@@ -587,16 +597,6 @@
     "plataforma": "lomadee",
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/179832/104047_1.jpg?v=638990728678100000",
     "link": "https://lmdee.link/RcafngNutF1O",
-    "atualizado": "21/11/2026 05:14"
-  },
-  {
-    "numero": 69,
-    "titulo": "Assadeira para Pão de Semolina",
-    "preco": 298.8,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183468/104463_1.jpg?v=639221615503670000",
-    "link": "https://lmdee.link/WXuFSkXPbm6U",
     "atualizado": "21/11/2026 05:14"
   }
 ]
