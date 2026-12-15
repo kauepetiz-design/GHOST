@@ -1,5 +1,25 @@
 [
   {
+    "numero": 79,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 350.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183398/104355_1.jpg?v=639201620042430000",
+    "link": "https://lmdee.link/UjAZlmMHS8Aq",
+    "atualizado": "15/12/2026 17:15"
+  },
+  {
+    "numero": 112,
+    "titulo": "Máquina de Waffle Mondial Pratic",
+    "preco": 174.4,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB4533546238",
+    "atualizado": "15/12/2026 17:15"
+  },
+  {
     "numero": 82,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 350.0,
@@ -67,16 +87,6 @@
     "plataforma": "lomadee",
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183462/104462_1.jpg?v=639221611697630000",
     "link": "https://lmdee.link/50iA1sr5uf7h",
-    "atualizado": "13/12/2026 11:22"
-  },
-  {
-    "numero": 79,
-    "titulo": "Assadeira Smart para Pão Francês",
-    "preco": 350.0,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183398/104355_1.jpg?v=639201620042430000",
-    "link": "https://lmdee.link/UjAZlmMHS8Aq",
     "atualizado": "13/12/2026 11:22"
   },
   {
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_864038-MLA100027785333_122025-AB.webp",
     "link": "https://meli.la/15PwCBs",
     "atualizado": "22/11/2026 15:30"
-  },
-  {
-    "numero": 9,
-    "titulo": "Kit 6 potes de vidro 640 ml com 4",
-    "preco": 52.09,
-    "preco_de": 149.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_949846-MLA112368844650_062026-AB.webp",
-    "link": "https://meli.la/13G1iVU",
-    "atualizado": "22/11/2026 05:01"
   }
 ]
