@@ -1,5 +1,15 @@
 [
   {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "16/12/2026 18:21"
+  },
+  {
     "numero": 112,
     "titulo": "Máquina de Waffle Mondial Pratic",
     "preco": 174.4,
@@ -128,16 +138,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
     "atualizado": "12/12/2026 23:46"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "12/12/2026 12:32"
   },
   {
     "numero": 85,
