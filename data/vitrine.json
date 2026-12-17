@@ -1,5 +1,25 @@
 [
   {
+    "numero": 113,
+    "titulo": "Garrafa Térmica 1 Litro",
+    "preco": 39.99,
+    "preco_de": 99.9,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
+    "atualizado": "17/12/2026 04:10"
+  },
+  {
+    "numero": 116,
+    "titulo": "Máquina de Waffle Britânia Golden",
+    "preco": 129.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
+    "atualizado": "17/12/2026 04:10"
+  },
+  {
     "numero": 104,
     "titulo": "Cafeteira Espresso de Cápsula",
     "preco": 558.83,
@@ -88,16 +108,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
     "link": "https://lmdee.link/mCTPlwABm0Bg",
     "atualizado": "16/12/2026 02:00"
-  },
-  {
-    "numero": 113,
-    "titulo": "Garrafa Térmica 1 Litro",
-    "preco": 39.99,
-    "preco_de": 99.9,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
-    "atualizado": "16/12/2026 01:59"
   },
   {
     "numero": 79,
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_832995-MLA99509482724_112025-AB.webp",
     "link": "https://meli.la/2PPnb6K",
     "atualizado": "27/11/2026 16:53"
-  },
-  {
-    "numero": 23,
-    "titulo": "Conjunto de 5 panelas caçarola com 3",
-    "preco": 179.91,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_937372-MLA118383619877_092026-AB.webp",
-    "link": "https://meli.la/25t4T2m",
-    "atualizado": "27/11/2026 06:38"
   }
 ]
