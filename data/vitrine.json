@@ -1,5 +1,15 @@
 [
   {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "17/12/2026 19:25"
+  },
+  {
     "numero": 79,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 350.0,
@@ -78,16 +88,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/pipoqueira-popflix-mondial-vermelho1200w-pp-03/p/MLB13471360",
     "atualizado": "16/12/2026 22:45"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "16/12/2026 18:21"
   },
   {
     "numero": 112,
