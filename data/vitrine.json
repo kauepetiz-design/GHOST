@@ -1,5 +1,25 @@
 [
   {
+    "numero": 82,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 350.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
+    "link": "https://lmdee.link/hnJQVnIsGreh",
+    "atualizado": "16/12/2026 22:45"
+  },
+  {
+    "numero": 115,
+    "titulo": "Pipoqueira Elétrica Mondial Popflix",
+    "preco": 133.27,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/pipoqueira-popflix-mondial-vermelho1200w-pp-03/p/MLB13471360",
+    "atualizado": "16/12/2026 22:45"
+  },
+  {
     "numero": 105,
     "titulo": "Panela de Pressão Elétrica Digital",
     "preco": 380.56,
@@ -78,16 +98,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183398/104355_1.jpg?v=639201620042430000",
     "link": "https://lmdee.link/UjAZlmMHS8Aq",
     "atualizado": "15/12/2026 17:15"
-  },
-  {
-    "numero": 82,
-    "titulo": "Assadeira Smart para Pão Francês",
-    "preco": 350.0,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
-    "link": "https://lmdee.link/hnJQVnIsGreh",
-    "atualizado": "15/12/2026 16:49"
   },
   {
     "numero": 110,
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_937372-MLA118383619877_092026-AB.webp",
     "link": "https://meli.la/25t4T2m",
     "atualizado": "27/11/2026 06:38"
-  },
-  {
-    "numero": 71,
-    "titulo": "Forma para Dadinho de Tapioca 35mm",
-    "preco": 249.99,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183533/Sem-nome--1200-x-1200-px---3-.jpg?v=639237740261770000",
-    "link": "https://lmdee.link/qLodKf31fjUw",
-    "atualizado": "27/11/2026 00:37"
   }
 ]
