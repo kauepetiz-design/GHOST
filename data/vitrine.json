@@ -1,5 +1,15 @@
 [
   {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "16/12/2026 22:56"
+  },
+  {
     "numero": 82,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 350.0,
@@ -118,16 +128,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
     "atualizado": "14/12/2026 12:32"
-  },
-  {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
-    "atualizado": "13/12/2026 23:25"
   },
   {
     "numero": 10,
