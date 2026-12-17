@@ -1096,7 +1096,33 @@
     "nota_chef": "",
     "keyword": "copo",
     "coletado_em": "2026-12-17T14:10:54.398663-03:00",
-    "links": {}
+    "links": {
+      "whatsapp": "https://www.mundovem.com.br/kit-copo-fresc-infantil-amarelo-verde-azul-polipropileno-vem/p"
+    },
+    "numero": 91,
+    "copy": {
+      "titulo_curto": "Kit Copo Fresc Infantil Amarelo,",
+      "gancho": "Isso aqui resolve um problema chato da cozinha",
+      "dica_chef": "Na cozinha profissional, ferramenta certa economiza tempo todo dia. Esse é daqueles que você usa mais do que imagina.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Cozinha de chef gastando pouco? Olha isso.",
+        "produto": "Kit Copo Fresc Infantil Amarelo,.",
+        "dica": "Na cozinha profissional, ferramenta certa economiza tempo todo dia."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "lomadee:2490",
@@ -1188,7 +1214,33 @@
     "nota_chef": "",
     "keyword": "organizador de geladeira",
     "coletado_em": "2026-12-17T14:10:54.398663-03:00",
-    "links": {}
+    "links": {
+      "whatsapp": "https://www.mundovem.com.br/pote-organizador-food-service-18-litros-com-medidor-policarbonato-vem/p"
+    },
+    "numero": 81,
+    "copy": {
+      "titulo_curto": "Pote Organizador para Food Service 18",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Pote transparente e etiquetado é regra na cozinha profissional: você vê o que tem e evita desperdício.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Achado que vale cada centavo.",
+        "produto": "Pote Organizador para Food Service 18.",
+        "dica": "Pote transparente e etiquetado é regra na cozinha profissional: você vê o que tem e evita desperdício."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "lomadee:2525",
@@ -1606,6 +1658,32 @@
     "nota_chef": "",
     "keyword": "taça",
     "coletado_em": "2026-12-17T14:10:54.398663-03:00",
-    "links": {}
+    "links": {
+      "whatsapp": "https://www.mundovem.com.br/taca-caribe-sobremesa-150ml-branca-polipropileno-vem/p"
+    },
+    "numero": 123,
+    "copy": {
+      "titulo_curto": "Taça Caribe para Sobremesa 150ml",
+      "gancho": "Isso aqui resolve um problema chato da cozinha",
+      "dica_chef": "Na cozinha profissional, ferramenta certa economiza tempo todo dia. Esse é daqueles que você usa mais do que imagina.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Olha esse achado de cozinha.",
+        "produto": "Taça Caribe para Sobremesa 150ml.",
+        "dica": "Na cozinha profissional, ferramenta certa economiza tempo todo dia."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   }
 ]
