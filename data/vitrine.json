@@ -1,5 +1,25 @@
 [
   {
+    "numero": 114,
+    "titulo": "Panela Wok Antiaderente Electrolux",
+    "preco": 209.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-wok-antiaderente-electrolux-design-28-cm/up/MLBU681261648",
+    "atualizado": "17/12/2026 19:44"
+  },
+  {
+    "numero": 124,
+    "titulo": "Esteira para Assadeira de Pão Francês",
+    "preco": 74.47,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183521/104457_1.jpg?v=639226586835370000",
+    "link": "https://lmdee.link/1eJbKmPK9eAK",
+    "atualizado": "17/12/2026 19:44"
+  },
+  {
     "numero": 105,
     "titulo": "Panela de Pressão Elétrica Digital",
     "preco": 380.56,
@@ -97,16 +117,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/p/MLB4533546238",
-    "atualizado": "16/12/2026 17:15"
-  },
-  {
-    "numero": 114,
-    "titulo": "Panela Wok Antiaderente Electrolux",
-    "preco": 209.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-wok-antiaderente-electrolux-design-28-cm/up/MLBU681261648",
     "atualizado": "16/12/2026 17:15"
   },
   {
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_811192-MLA95941429659_102025-AB.webp",
     "link": "https://meli.la/2Jw735t",
     "atualizado": "28/11/2026 00:14"
-  },
-  {
-    "numero": 27,
-    "titulo": "Air fryer Elgin Quad Fry 4,2 L",
-    "preco": 145.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_813389-MLA99520090726_112025-AB.webp",
-    "link": "https://meli.la/1bd2Fef",
-    "atualizado": "27/11/2026 16:53"
   }
 ]
