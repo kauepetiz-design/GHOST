@@ -1,5 +1,15 @@
 [
   {
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux",
+    "preco": 439.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+    "atualizado": "18/12/2026 14:50"
+  },
+  {
     "numero": 115,
     "titulo": "Pipoqueira Elétrica Mondial Popflix",
     "preco": 133.27,
@@ -208,16 +218,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
     "atualizado": "14/12/2026 12:32"
-  },
-  {
-    "numero": 107,
-    "titulo": "Seladora a Vácuo Electrolux",
-    "preco": 439.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
-    "atualizado": "12/12/2026 23:46"
   },
   {
     "numero": 85,
