@@ -1,5 +1,25 @@
 [
   {
+    "numero": 70,
+    "titulo": "Assadeira para Pão de Semolina",
+    "preco": 265.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
+    "link": "https://lmdee.link/onrvruRIfenp",
+    "atualizado": "18/12/2026 03:29"
+  },
+  {
+    "numero": 125,
+    "titulo": "Esteira para Assadeira de Pão Francês",
+    "preco": 64.75,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183518/104456_1.jpg?v=639226585732770000",
+    "link": "https://lmdee.link/Y6fho3K0LyY7",
+    "atualizado": "18/12/2026 03:29"
+  },
+  {
     "numero": 71,
     "titulo": "Forma para Dadinho de Tapioca 35mm",
     "preco": 249.99,
@@ -147,16 +167,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
-    "atualizado": "16/12/2026 09:18"
-  },
-  {
-    "numero": 70,
-    "titulo": "Assadeira para Pão de Semolina",
-    "preco": 265.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
-    "link": "https://lmdee.link/onrvruRIfenp",
     "atualizado": "16/12/2026 09:18"
   },
   {
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_762324-MLA114173652868_082026-AB.webp",
     "link": "https://meli.la/1oD9W6i",
     "atualizado": "28/11/2026 15:51"
-  },
-  {
-    "numero": 14,
-    "titulo": "Kit 10 potes de vidro com tampa",
-    "preco": 128.25,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_777723-MLA109742348077_032026-AB.webp",
-    "link": "https://meli.la/1dF6658",
-    "atualizado": "28/11/2026 05:52"
   }
 ]
