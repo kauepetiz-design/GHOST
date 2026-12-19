@@ -1,5 +1,25 @@
 [
   {
+    "numero": 116,
+    "titulo": "Máquina de Waffle Britânia Golden",
+    "preco": 129.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
+    "atualizado": "19/12/2026 03:06"
+  },
+  {
+    "numero": 67,
+    "titulo": "Forma para Dadinho de Tapioca 35MM",
+    "preco": 302.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178247/104095_1.jpg?v=638983839059300000",
+    "link": "https://lmdee.link/0ep2Ib7UXUHH",
+    "atualizado": "19/12/2026 03:06"
+  },
+  {
     "numero": 109,
     "titulo": "Air Fryer Philips Walita Série 2000",
     "preco": 421.0,
@@ -160,16 +180,6 @@
     "atualizado": "17/12/2026 15:01"
   },
   {
-    "numero": 67,
-    "titulo": "Forma para Dadinho de Tapioca 35MM",
-    "preco": 302.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178247/104095_1.jpg?v=638983839059300000",
-    "link": "https://lmdee.link/0ep2Ib7UXUHH",
-    "atualizado": "17/12/2026 14:11"
-  },
-  {
     "numero": 117,
     "titulo": "Liquidificador Portátil Wap Blender",
     "preco": 140.25,
@@ -187,16 +197,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
-    "atualizado": "17/12/2026 04:10"
-  },
-  {
-    "numero": 116,
-    "titulo": "Máquina de Waffle Britânia Golden",
-    "preco": 129.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
     "atualizado": "17/12/2026 04:10"
   },
   {
