@@ -7692,5 +7692,14 @@
     "numero": 104,
     "titulo": "Cafeteira Espresso de Cápsula Nespresso Essenza Mini C30 19 bar",
     "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur17:2801135479",
+    "canal": "threads",
+    "quando": "2026-12-19T12:50:31.842782-03:00",
+    "numero": 106,
+    "titulo": "Air Fryer Forno Philco PAF16C 16L Digital",
+    "plataforma": "mercadolivre",
+    "post_id": "18136463600485702"
   }
 ]
