@@ -539,7 +539,33 @@
     "nota_chef": "",
     "keyword": "assadeira",
     "coletado_em": "2026-12-19T12:49:32.137976-03:00",
-    "links": {}
+    "links": {
+      "whatsapp": "https://www.mundovem.com.br/esteira-para-assadeira-de-pao-frances-80x8cm-vermelha-em-silicone-silpro/p"
+    },
+    "numero": 124,
+    "copy": {
+      "titulo_curto": "Esteira para Assadeira de Pão Francês",
+      "gancho": "Parece bobo, mas muda sua rotina na cozinha",
+      "dica_chef": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "Preço justo pelo que entrega"
+      ],
+      "video": {
+        "gancho": "Isso resolve um problema chato da cozinha.",
+        "produto": "Esteira para Assadeira de Pão Francês.",
+        "dica": "Silicone não risca antiaderente e aguenta calor. Espátula boa raspa a panela toda e nada se perde."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "lomadee:2920",
@@ -953,7 +979,33 @@
     "nota_chef": "",
     "keyword": "pote hermético",
     "coletado_em": "2026-12-19T12:49:32.137976-03:00",
-    "links": {}
+    "links": {
+      "whatsapp": "https://www.mundovem.com.br/pote-batch%E2%80%93cooking-hermetico-2l-com-vedacao-azul-tritan-vem/p"
+    },
+    "numero": 128,
+    "copy": {
+      "titulo_curto": "Pote Batch Cooking Hermético 2L",
+      "gancho": "Cozinha de chef gastando pouco",
+      "dica_chef": "Pote transparente e etiquetado é regra na cozinha profissional: você vê o que tem e evita desperdício.",
+      "beneficios": [
+        "Bem avaliado por quem comprou",
+        "Muito procurado",
+        "30% abaixo do preço cheio"
+      ],
+      "video": {
+        "gancho": "Olha esse achado de cozinha.",
+        "produto": "Pote Batch Cooking Hermético 2L.",
+        "dica": "Pote transparente e etiquetado é regra na cozinha profissional: você vê o que tem e evita desperdício."
+      },
+      "hashtags": [
+        "achadinhos",
+        "cozinha",
+        "dicasdecozinha",
+        "utilidadesdomesticas",
+        "achadinhosshopee"
+      ],
+      "origem": "template"
+    }
   },
   {
     "id": "lomadee:2748",
