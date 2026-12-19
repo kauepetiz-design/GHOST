@@ -1,5 +1,25 @@
 [
   {
+    "numero": 125,
+    "titulo": "Esteira para Assadeira de Pão Francês",
+    "preco": 64.75,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183518/104456_1.jpg?v=639226585732770000",
+    "link": "https://lmdee.link/Y6fho3K0LyY7",
+    "atualizado": "19/12/2026 17:12"
+  },
+  {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "19/12/2026 17:12"
+  },
+  {
     "numero": 10,
     "titulo": "Assadeira para Pão de Semolina",
     "preco": 265.17,
@@ -130,16 +150,6 @@
     "atualizado": "18/12/2026 03:29"
   },
   {
-    "numero": 125,
-    "titulo": "Esteira para Assadeira de Pão Francês",
-    "preco": 64.75,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183518/104456_1.jpg?v=639226585732770000",
-    "link": "https://lmdee.link/Y6fho3K0LyY7",
-    "atualizado": "18/12/2026 03:29"
-  },
-  {
     "numero": 71,
     "titulo": "Forma para Dadinho de Tapioca 35mm",
     "preco": 249.99,
@@ -168,16 +178,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183521/104457_1.jpg?v=639226586835370000",
     "link": "https://lmdee.link/1eJbKmPK9eAK",
     "atualizado": "17/12/2026 19:44"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "17/12/2026 19:25"
   },
   {
     "numero": 79,
