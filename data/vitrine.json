@@ -1,5 +1,25 @@
 [
   {
+    "numero": 71,
+    "titulo": "Forma para Dadinho de Tapioca 35mm",
+    "preco": 249.99,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183533/Sem-nome--1200-x-1200-px---3-.jpg?v=639237740261770000",
+    "link": "https://lmdee.link/qLodKf31fjUw",
+    "atualizado": "20/12/2026 17:32"
+  },
+  {
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux",
+    "preco": 439.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+    "atualizado": "20/12/2026 17:32"
+  },
+  {
     "numero": 114,
     "titulo": "Panela Wok Antiaderente Electrolux",
     "preco": 209.9,
@@ -88,16 +108,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/180402/2260_01.jpg?v=638993341763500000",
     "link": "https://lmdee.link/N2yT23t4lGVQ",
     "atualizado": "20/12/2026 03:10"
-  },
-  {
-    "numero": 107,
-    "titulo": "Seladora a Vácuo Electrolux",
-    "preco": 439.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
-    "atualizado": "19/12/2026 23:16"
   },
   {
     "numero": 117,
@@ -248,16 +258,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
     "link": "https://lmdee.link/onrvruRIfenp",
     "atualizado": "18/12/2026 03:29"
-  },
-  {
-    "numero": 71,
-    "titulo": "Forma para Dadinho de Tapioca 35mm",
-    "preco": 249.99,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183533/Sem-nome--1200-x-1200-px---3-.jpg?v=639237740261770000",
-    "link": "https://lmdee.link/qLodKf31fjUw",
-    "atualizado": "17/12/2026 23:07"
   },
   {
     "numero": 111,
