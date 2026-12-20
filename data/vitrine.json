@@ -1,5 +1,15 @@
 [
   {
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux",
+    "preco": 439.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+    "atualizado": "19/12/2026 23:16"
+  },
+  {
     "numero": 117,
     "titulo": "Liquidificador Portátil Wap Blender",
     "preco": 140.25,
@@ -148,16 +158,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183515/104453_1.jpg?v=639226557989670000",
     "link": "https://lmdee.link/iTggnXiCBW3N",
     "atualizado": "18/12/2026 18:04"
-  },
-  {
-    "numero": 107,
-    "titulo": "Seladora a Vácuo Electrolux",
-    "preco": 439.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
-    "atualizado": "18/12/2026 14:50"
   },
   {
     "numero": 115,
