@@ -7861,5 +7861,50 @@
     "numero": 126,
     "titulo": "Esteira para Assadeira de Pão Francês 70x8,5cm Vermelha em Silicone - Linha Pró Chef Silpr",
     "plataforma": "lomadee"
+  },
+  {
+    "id": "lomadee:2906",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-20T14:30:40.567202-03:00",
+    "numero": 79,
+    "titulo": "Assadeira Smart para Pão Francês 40x60cm Preta com 5 Tiras em Silicone - Linha Pró Chef Si",
+    "plataforma": "lomadee",
+    "post_id": "18041088500889522"
+  },
+  {
+    "id": "mercadolivre:cur9:2640420059",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-20T14:30:40.573232-03:00",
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula Nespresso Essenza Mini C30 19 bar",
+    "plataforma": "mercadolivre",
+    "post_id": "18041088500889522"
+  },
+  {
+    "id": "mercadolivre:cur3:3548364500",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-20T14:30:40.578612-03:00",
+    "numero": 112,
+    "titulo": "Máquina de Waffle Mondial Pratic Waffle GW-01 1200W",
+    "plataforma": "mercadolivre",
+    "post_id": "18041088500889522"
+  },
+  {
+    "id": "mercadolivre:cur11:2845723953",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-20T14:30:40.583888-03:00",
+    "numero": 113,
+    "titulo": "Garrafa Térmica 1 Litro com Termômetro LED Inox",
+    "plataforma": "mercadolivre",
+    "post_id": "18041088500889522"
+  },
+  {
+    "id": "mercadolivre:cur13:2824702730",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-20T14:30:40.589210-03:00",
+    "numero": 114,
+    "titulo": "Panela Wok Antiaderente Electrolux Design 28 cm",
+    "plataforma": "mercadolivre",
+    "post_id": "18041088500889522"
   }
 ]
