@@ -1,5 +1,25 @@
 [
   {
+    "numero": 68,
+    "titulo": "Forma para Dadinho de Tapioca 35mm",
+    "preco": 302.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178238/Generated-Image-September-11-2025---5_45PM.png?v=638983838803600000",
+    "link": "https://lmdee.link/rTiEKLlG4GYP",
+    "atualizado": "20/12/2026 03:10"
+  },
+  {
+    "numero": 81,
+    "titulo": "Pote Organizador para Food Service 18",
+    "preco": 290.31,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/180402/2260_01.jpg?v=638993341763500000",
+    "link": "https://lmdee.link/N2yT23t4lGVQ",
+    "atualizado": "20/12/2026 03:10"
+  },
+  {
     "numero": 107,
     "titulo": "Seladora a Vácuo Electrolux",
     "preco": 439.9,
@@ -278,16 +298,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/181932/104205_1.jpg?v=639002070324100000",
     "link": "https://lmdee.link/1a96Q69pbnjY",
     "atualizado": "12/12/2026 12:32"
-  },
-  {
-    "numero": 68,
-    "titulo": "Forma para Dadinho de Tapioca 35mm",
-    "preco": 302.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178238/Generated-Image-September-11-2025---5_45PM.png?v=638983838803600000",
-    "link": "https://lmdee.link/rTiEKLlG4GYP",
-    "atualizado": "12/12/2026 01:06"
   },
   {
     "numero": 94,
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689924-MLA99949592111_112025-AB.webp",
     "link": "https://meli.la/171CqHo",
     "atualizado": "29/11/2026 16:09"
-  },
-  {
-    "numero": 31,
-    "titulo": "Porta-temperos giratório com 9 potes",
-    "preco": 39.48,
-    "preco_de": 65.9,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_990225-MLA116049570700_092026-AB.webp",
-    "link": "https://meli.la/1BFE1Be",
-    "atualizado": "29/11/2026 05:40"
   }
 ]
