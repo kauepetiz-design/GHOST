@@ -1,5 +1,25 @@
 [
   {
+    "numero": 120,
+    "titulo": "Cafeteira Prensa Francesa 600 ml",
+    "preco": 39.6,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-prensa-francesa-600ml-cafe-cha-leite-3-modelos/p/MLB80201728",
+    "atualizado": "21/12/2026 17:11"
+  },
+  {
+    "numero": 109,
+    "titulo": "Air Fryer Philips Walita Série 2000",
+    "preco": 421.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
+    "atualizado": "21/12/2026 17:11"
+  },
+  {
     "numero": 118,
     "titulo": "Moedor de Café Elétrico Oster Inox",
     "preco": 130.64,
@@ -228,16 +248,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178247/104095_1.jpg?v=638983839059300000",
     "link": "https://lmdee.link/0ep2Ib7UXUHH",
     "atualizado": "19/12/2026 03:06"
-  },
-  {
-    "numero": 109,
-    "titulo": "Air Fryer Philips Walita Série 2000",
-    "preco": 421.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
-    "atualizado": "18/12/2026 22:33"
   },
   {
     "numero": 75,
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_746561-MLA111291534913_052026-AB.webp",
     "link": "https://meli.la/1i99JjY",
     "atualizado": "29/11/2026 23:39"
-  },
-  {
-    "numero": 32,
-    "titulo": "Kit 4 utensílios inox: colher, concha",
-    "preco": 29.0,
-    "preco_de": 49.99,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_620484-MLB83922857128_042025-AB.webp",
-    "link": "https://meli.la/2qxTMW9",
-    "atualizado": "29/11/2026 16:09"
   }
 ]
