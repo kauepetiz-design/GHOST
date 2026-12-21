@@ -1,5 +1,25 @@
 [
   {
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
+    "preco": 239.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
+    "atualizado": "20/12/2026 21:21"
+  },
+  {
+    "numero": 119,
+    "titulo": "Espremedor de Frutas Mondial Turbo",
+    "preco": 117.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/espremedor-de-frutas-mondial-turbo-citrus-e01-125l-110v/up/MLBU6132650458",
+    "atualizado": "20/12/2026 21:21"
+  },
+  {
     "numero": 78,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 180.0,
@@ -138,16 +158,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/moedor-de-cafe-eletrico-inox-oster-omdr110-220v/up/MLBU3358176914",
     "atualizado": "19/12/2026 20:50"
-  },
-  {
-    "numero": 108,
-    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
-    "preco": 239.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
-    "atualizado": "19/12/2026 20:22"
   },
   {
     "numero": 82,
@@ -587,16 +597,6 @@
     "plataforma": "mercadolivre",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_620484-MLB83922857128_042025-AB.webp",
     "link": "https://meli.la/2qxTMW9",
-    "atualizado": "29/11/2026 16:09"
-  },
-  {
-    "numero": 24,
-    "titulo": "Panela de arroz elétrica Dako 4 L",
-    "preco": 160.89,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_689924-MLA99949592111_112025-AB.webp",
-    "link": "https://meli.la/171CqHo",
     "atualizado": "29/11/2026 16:09"
   }
 ]
