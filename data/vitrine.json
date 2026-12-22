@@ -1,5 +1,25 @@
 [
   {
+    "numero": 126,
+    "titulo": "Esteira para Assadeira de Pão Francês",
+    "preco": 56.35,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183515/104453_1.jpg?v=639226557989670000",
+    "link": "https://lmdee.link/iTggnXiCBW3N",
+    "atualizado": "21/12/2026 23:38"
+  },
+  {
+    "numero": 127,
+    "titulo": "Esteira para Assadeira de Pão Francês",
+    "preco": 54.75,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183506/104452_1.jpg?v=639226553530030000",
+    "link": "https://lmdee.link/vUxuoPPWdsXh",
+    "atualizado": "21/12/2026 23:38"
+  },
+  {
     "numero": 78,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 180.0,
@@ -258,26 +278,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183512/104317_1.jpg?v=639226557305730000",
     "link": "https://lmdee.link/RiIbSBet9I6M",
     "atualizado": "18/12/2026 21:24"
-  },
-  {
-    "numero": 127,
-    "titulo": "Esteira para Assadeira de Pão Francês",
-    "preco": 54.75,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183506/104452_1.jpg?v=639226553530030000",
-    "link": "https://lmdee.link/vUxuoPPWdsXh",
-    "atualizado": "18/12/2026 18:04"
-  },
-  {
-    "numero": 126,
-    "titulo": "Esteira para Assadeira de Pão Francês",
-    "preco": 56.35,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183515/104453_1.jpg?v=639226557989670000",
-    "link": "https://lmdee.link/iTggnXiCBW3N",
-    "atualizado": "18/12/2026 18:04"
   },
   {
     "numero": 115,
