@@ -1,5 +1,15 @@
 [
   {
+    "numero": 109,
+    "titulo": "Air Fryer Philips Walita Série 2000",
+    "preco": 421.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
+    "atualizado": "22/12/2026 20:59"
+  },
+  {
     "numero": 119,
     "titulo": "Espremedor de Frutas Mondial Turbo",
     "preco": 117.0,
@@ -117,16 +127,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-prensa-francesa-600ml-cafe-cha-leite-3-modelos/p/MLB80201728",
-    "atualizado": "21/12/2026 17:11"
-  },
-  {
-    "numero": 109,
-    "titulo": "Air Fryer Philips Walita Série 2000",
-    "preco": 421.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
     "atualizado": "21/12/2026 17:11"
   },
   {
