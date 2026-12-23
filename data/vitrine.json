@@ -1,5 +1,15 @@
 [
   {
+    "numero": 111,
+    "titulo": "Cafeteira Elétrica Electrolux ECM25",
+    "preco": 279.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
+    "atualizado": "23/12/2026 16:15"
+  },
+  {
     "numero": 10,
     "titulo": "Assadeira para Pão de Semolina",
     "preco": 265.17,
@@ -318,16 +328,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/pipoqueira-popflix-mondial-vermelho1200w-pp-03/p/MLB13471360",
     "atualizado": "18/12/2026 13:43"
-  },
-  {
-    "numero": 111,
-    "titulo": "Cafeteira Elétrica Electrolux ECM25",
-    "preco": 279.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
-    "atualizado": "16/12/2026 09:18"
   },
   {
     "numero": 85,
