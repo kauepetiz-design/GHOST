@@ -1,5 +1,25 @@
 [
   {
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux",
+    "preco": 439.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+    "atualizado": "23/12/2026 04:09"
+  },
+  {
+    "numero": 110,
+    "titulo": "Forno Elétrico de Bancada Philco 46",
+    "preco": 394.71,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
+    "atualizado": "23/12/2026 04:09"
+  },
+  {
     "numero": 109,
     "titulo": "Air Fryer Philips Walita Série 2000",
     "preco": 421.0,
@@ -170,16 +190,6 @@
     "atualizado": "20/12/2026 17:32"
   },
   {
-    "numero": 107,
-    "titulo": "Seladora a Vácuo Electrolux",
-    "preco": 439.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
-    "atualizado": "20/12/2026 17:32"
-  },
-  {
     "numero": 114,
     "titulo": "Panela Wok Antiaderente Electrolux",
     "preco": 209.9,
@@ -318,16 +328,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
     "atualizado": "16/12/2026 09:18"
-  },
-  {
-    "numero": 110,
-    "titulo": "Forno Elétrico de Bancada Philco 46",
-    "preco": 394.71,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
-    "atualizado": "15/12/2026 05:32"
   },
   {
     "numero": 85,
