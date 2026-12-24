@@ -1,5 +1,25 @@
 [
   {
+    "numero": 109,
+    "titulo": "Air Fryer Philips Walita Série 2000",
+    "preco": 421.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
+    "atualizado": "24/12/2026 14:40"
+  },
+  {
+    "numero": 82,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 350.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
+    "link": "https://lmdee.link/hnJQVnIsGreh",
+    "atualizado": "24/12/2026 14:40"
+  },
+  {
     "numero": 104,
     "titulo": "Cafeteira Espresso de Cápsula",
     "preco": 558.83,
@@ -98,16 +118,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
     "atualizado": "23/12/2026 04:09"
-  },
-  {
-    "numero": 109,
-    "titulo": "Air Fryer Philips Walita Série 2000",
-    "preco": 421.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
-    "atualizado": "22/12/2026 20:59"
   },
   {
     "numero": 119,
@@ -288,16 +298,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/liquidificador-portatil-wap-blender-go-wbg600-700ml-com-4-laminas-em-inox-e-trava-de-seguranca/p/MLB57833381",
     "atualizado": "19/12/2026 20:50"
-  },
-  {
-    "numero": 82,
-    "titulo": "Assadeira Smart para Pão Francês",
-    "preco": 350.0,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
-    "link": "https://lmdee.link/hnJQVnIsGreh",
-    "atualizado": "19/12/2026 17:29"
   },
   {
     "numero": 125,
