@@ -1,5 +1,15 @@
 [
   {
+    "numero": 111,
+    "titulo": "Cafeteira Elétrica Electrolux ECM25",
+    "preco": 279.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
+    "atualizado": "24/12/2026 20:44"
+  },
+  {
     "numero": 130,
     "titulo": "Prato Elegance Raso Redondo 25cm",
     "preco": 16.23,
@@ -98,16 +108,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-prensa-francesa-600ml-cafe-cha-leite-3-modelos/p/MLB80201728",
     "atualizado": "23/12/2026 20:42"
-  },
-  {
-    "numero": 111,
-    "titulo": "Cafeteira Elétrica Electrolux ECM25",
-    "preco": 279.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
-    "atualizado": "23/12/2026 16:15"
   },
   {
     "numero": 10,
