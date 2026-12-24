@@ -1,5 +1,25 @@
 [
   {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "24/12/2026 04:20"
+  },
+  {
+    "numero": 78,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 180.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
+    "link": "https://lmdee.link/mCTPlwABm0Bg",
+    "atualizado": "24/12/2026 04:20"
+  },
+  {
     "numero": 106,
     "titulo": "Air Fryer Forno Philco PAF16C 16L",
     "preco": 416.13,
@@ -110,16 +130,6 @@
     "atualizado": "22/12/2026 20:47"
   },
   {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
-    "atualizado": "22/12/2026 16:34"
-  },
-  {
     "numero": 105,
     "titulo": "Panela de Pressão Elétrica Digital",
     "preco": 380.56,
@@ -178,16 +188,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183506/104452_1.jpg?v=639226553530030000",
     "link": "https://lmdee.link/vUxuoPPWdsXh",
     "atualizado": "21/12/2026 23:38"
-  },
-  {
-    "numero": 78,
-    "titulo": "Assadeira Smart para Pão Francês",
-    "preco": 180.0,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
-    "link": "https://lmdee.link/mCTPlwABm0Bg",
-    "atualizado": "21/12/2026 18:15"
   },
   {
     "numero": 118,
