@@ -1,5 +1,25 @@
 [
   {
+    "numero": 110,
+    "titulo": "Forno Elétrico de Bancada Philco 46",
+    "preco": 394.71,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
+    "atualizado": "25/12/2026 14:38"
+  },
+  {
+    "numero": 128,
+    "titulo": "Pote Batch Cooking Hermético 2L",
+    "preco": 77.1,
+    "preco_de": 110.14,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183233/104174_1--1-.jpg?v=639173819475700000",
+    "link": "https://lmdee.link/UHgpga7Q6tg1",
+    "atualizado": "25/12/2026 14:38"
+  },
+  {
     "numero": 81,
     "titulo": "Pote Organizador para Food Service 18",
     "preco": 290.31,
@@ -48,16 +68,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178950/104305_1.jpg?v=638987432514330000",
     "link": "https://lmdee.link/4NsUZo4hYw4r",
     "atualizado": "24/12/2026 20:25"
-  },
-  {
-    "numero": 110,
-    "titulo": "Forno Elétrico de Bancada Philco 46",
-    "preco": 394.71,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
-    "atualizado": "24/12/2026 16:09"
   },
   {
     "numero": 109,
@@ -588,15 +598,5 @@
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-O-jogo-de-tacas-bowls-de-vidro-para-sobremesas-e-sorvete.webp",
     "link": "https://meli.la/1NTGSPw",
     "atualizado": "02/12/2026 05:50"
-  },
-  {
-    "numero": 34,
-    "titulo": "Cortador fatiador ralador de legumes",
-    "preco": 39.77,
-    "preco_de": 59.99,
-    "plataforma": "mercadolivre",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_894077-MLA115247245255_072026-AB.webp",
-    "link": "https://meli.la/2iAN7g6",
-    "atualizado": "30/11/2026 21:00"
   }
 ]
