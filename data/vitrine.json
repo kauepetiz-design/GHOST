@@ -1,5 +1,15 @@
 [
   {
+    "numero": 113,
+    "titulo": "Garrafa Térmica 1 Litro",
+    "preco": 39.99,
+    "preco_de": 99.9,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
+    "atualizado": "25/12/2026 20:33"
+  },
+  {
     "numero": 79,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 350.0,
@@ -307,16 +317,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/panela-wok-antiaderente-electrolux-design-28-cm/up/MLBU681261648",
-    "atualizado": "20/12/2026 14:29"
-  },
-  {
-    "numero": 113,
-    "titulo": "Garrafa Térmica 1 Litro",
-    "preco": 39.99,
-    "preco_de": 99.9,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
     "atualizado": "20/12/2026 14:29"
   },
   {
