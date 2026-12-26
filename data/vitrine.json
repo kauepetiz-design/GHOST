@@ -1,5 +1,25 @@
 [
   {
+    "numero": 78,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 180.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
+    "link": "https://lmdee.link/mCTPlwABm0Bg",
+    "atualizado": "26/12/2026 13:49"
+  },
+  {
+    "numero": 70,
+    "titulo": "Assadeira para Pão de Semolina",
+    "preco": 265.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
+    "link": "https://lmdee.link/onrvruRIfenp",
+    "atualizado": "26/12/2026 13:49"
+  },
+  {
     "numero": 74,
     "titulo": "Prato de Bolo Elegance Redondo 30cm",
     "preco": 108.76,
@@ -150,16 +170,6 @@
     "atualizado": "24/12/2026 04:20"
   },
   {
-    "numero": 78,
-    "titulo": "Assadeira Smart para Pão Francês",
-    "preco": 180.0,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
-    "link": "https://lmdee.link/mCTPlwABm0Bg",
-    "atualizado": "24/12/2026 04:20"
-  },
-  {
     "numero": 106,
     "titulo": "Air Fryer Forno Philco PAF16C 16L",
     "preco": 416.13,
@@ -298,16 +308,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
     "atualizado": "21/12/2026 04:10"
-  },
-  {
-    "numero": 70,
-    "titulo": "Assadeira para Pão de Semolina",
-    "preco": 265.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
-    "link": "https://lmdee.link/onrvruRIfenp",
-    "atualizado": "20/12/2026 21:39"
   },
   {
     "numero": 71,
