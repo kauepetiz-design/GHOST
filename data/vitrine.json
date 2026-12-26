@@ -1,5 +1,15 @@
 [
   {
+    "numero": 110,
+    "titulo": "Forno Elétrico de Bancada Philco 46",
+    "preco": 394.71,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
+    "atualizado": "26/12/2026 19:20"
+  },
+  {
     "numero": 128,
     "titulo": "Pote Batch Cooking Hermético 2L",
     "preco": 77.1,
@@ -98,16 +108,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/181932/104205_1.jpg?v=639002070324100000",
     "link": "https://lmdee.link/1a96Q69pbnjY",
     "atualizado": "25/12/2026 20:24"
-  },
-  {
-    "numero": 110,
-    "titulo": "Forno Elétrico de Bancada Philco 46",
-    "preco": 394.71,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
-    "atualizado": "25/12/2026 14:38"
   },
   {
     "numero": 81,
