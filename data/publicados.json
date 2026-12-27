@@ -8672,5 +8672,50 @@
     "numero": 123,
     "titulo": "Taça Caribe para Sobremesa 150ml Branca em Polipropileno – Linha Tropical VEM",
     "plataforma": "lomadee"
+  },
+  {
+    "id": "mercadolivre:cur17:2801135479",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-27T15:13:41.560731-03:00",
+    "numero": 106,
+    "titulo": "Air Fryer Forno Philco PAF16C 16L Digital",
+    "plataforma": "mercadolivre",
+    "post_id": "17923617711494784"
+  },
+  {
+    "id": "mercadolivre:cur8:2636594325",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-27T15:13:41.568261-03:00",
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux VCELUX01-20 Portátil",
+    "plataforma": "mercadolivre",
+    "post_id": "17923617711494784"
+  },
+  {
+    "id": "mercadolivre:cur4:3104324610",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-27T15:13:41.574419-03:00",
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W 5 Temperaturas",
+    "plataforma": "mercadolivre",
+    "post_id": "17923617711494784"
+  },
+  {
+    "id": "mercadolivre:cur0:907067878",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-27T15:13:41.580660-03:00",
+    "numero": 109,
+    "titulo": "Air Fryer Philips Walita Série 2000 XL NA230 6,2L Digital 2000W",
+    "plataforma": "mercadolivre",
+    "post_id": "17923617711494784"
+  },
+  {
+    "id": "lomadee:2907",
+    "canal": "instagram_carrossel",
+    "quando": "2026-12-27T15:13:41.587050-03:00",
+    "numero": 82,
+    "titulo": "Assadeira Smart para Pão Francês 58x70cm Preta com 5 Tiras em Silicone - Linha Pró Chef Si",
+    "plataforma": "lomadee",
+    "post_id": "17923617711494784"
   }
 ]
