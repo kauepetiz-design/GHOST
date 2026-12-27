@@ -1,5 +1,15 @@
 [
   {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "26/12/2026 22:49"
+  },
+  {
     "numero": 111,
     "titulo": "Cafeteira Elétrica Electrolux ECM25",
     "preco": 279.0,
@@ -228,16 +238,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178238/Generated-Image-September-11-2025---5_45PM.png?v=638983838803600000",
     "link": "https://lmdee.link/rTiEKLlG4GYP",
     "atualizado": "22/12/2026 20:47"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "22/12/2026 14:56"
   },
   {
     "numero": 91,
