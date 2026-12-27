@@ -8580,5 +8580,13 @@
     "titulo": "Forno Elétrico de Bancada Philco 46 Litros PFE46B 1500W",
     "plataforma": "mercadolivre",
     "post_id": "18666243781046128"
+  },
+  {
+    "id": "mercadolivre:cur11:2845723953",
+    "canal": "telegram",
+    "quando": "2026-12-26T21:35:44.271178-03:00",
+    "numero": 113,
+    "titulo": "Garrafa Térmica 1 Litro com Termômetro LED Inox",
+    "plataforma": "mercadolivre"
   }
 ]
