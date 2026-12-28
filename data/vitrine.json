@@ -1,5 +1,25 @@
 [
   {
+    "numero": 82,
+    "titulo": "Assadeira Smart para Pão Francês",
+    "preco": 350.0,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
+    "link": "https://lmdee.link/hnJQVnIsGreh",
+    "atualizado": "28/12/2026 18:27"
+  },
+  {
+    "numero": 10,
+    "titulo": "Assadeira para Pão de Semolina",
+    "preco": 265.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183462/104462_1.jpg?v=639221611697630000",
+    "link": "https://lmdee.link/50iA1sr5uf7h",
+    "atualizado": "28/12/2026 18:27"
+  },
+  {
     "numero": 114,
     "titulo": "Panela Wok Antiaderente Electrolux",
     "preco": 209.9,
@@ -68,16 +88,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
     "atualizado": "27/12/2026 19:38"
-  },
-  {
-    "numero": 82,
-    "titulo": "Assadeira Smart para Pão Francês",
-    "preco": 350.0,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183401/104355_1.jpg?v=639202264981530000",
-    "link": "https://lmdee.link/hnJQVnIsGreh",
-    "atualizado": "27/12/2026 15:12"
   },
   {
     "numero": 109,
@@ -288,16 +298,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-prensa-francesa-600ml-cafe-cha-leite-3-modelos/p/MLB80201728",
     "atualizado": "23/12/2026 20:42"
-  },
-  {
-    "numero": 10,
-    "titulo": "Assadeira para Pão de Semolina",
-    "preco": 265.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183462/104462_1.jpg?v=639221611697630000",
-    "link": "https://lmdee.link/50iA1sr5uf7h",
-    "atualizado": "23/12/2026 14:52"
   },
   {
     "numero": 119,
