@@ -1,5 +1,15 @@
 [
   {
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux",
+    "preco": 439.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+    "atualizado": "29/12/2026 17:21"
+  },
+  {
     "numero": 70,
     "titulo": "Assadeira para Pão de Semolina",
     "preco": 265.17,
@@ -147,16 +157,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
-    "atualizado": "27/12/2026 15:12"
-  },
-  {
-    "numero": 107,
-    "titulo": "Seladora a Vácuo Electrolux",
-    "preco": 439.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
     "atualizado": "27/12/2026 15:12"
   },
   {
