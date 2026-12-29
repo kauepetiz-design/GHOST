@@ -1,5 +1,25 @@
 [
   {
+    "numero": 70,
+    "titulo": "Assadeira para Pão de Semolina",
+    "preco": 265.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
+    "link": "https://lmdee.link/onrvruRIfenp",
+    "atualizado": "29/12/2026 15:44"
+  },
+  {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "29/12/2026 15:44"
+  },
+  {
     "numero": 116,
     "titulo": "Máquina de Waffle Britânia Golden",
     "preco": 129.0,
@@ -110,16 +130,6 @@
     "atualizado": "27/12/2026 23:47"
   },
   {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
-    "atualizado": "27/12/2026 19:38"
-  },
-  {
     "numero": 109,
     "titulo": "Air Fryer Philips Walita Série 2000",
     "preco": 421.0,
@@ -207,16 +217,6 @@
     "plataforma": "lomadee",
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183566/Sem nome -1200 x 1200 px- -4-.png?v=639299219168670000",
     "link": "https://lmdee.link/mCTPlwABm0Bg",
-    "atualizado": "26/12/2026 13:49"
-  },
-  {
-    "numero": 70,
-    "titulo": "Assadeira para Pão de Semolina",
-    "preco": 265.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
-    "link": "https://lmdee.link/onrvruRIfenp",
     "atualizado": "26/12/2026 13:49"
   },
   {
