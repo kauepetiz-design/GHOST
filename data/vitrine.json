@@ -1,5 +1,25 @@
 [
   {
+    "numero": 116,
+    "titulo": "Máquina de Waffle Britânia Golden",
+    "preco": 129.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
+    "atualizado": "29/12/2026 05:13"
+  },
+  {
+    "numero": 67,
+    "titulo": "Forma para Dadinho de Tapioca 35MM",
+    "preco": 302.17,
+    "preco_de": null,
+    "plataforma": "lomadee",
+    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178247/104095_1.jpg?v=638983839059300000",
+    "link": "https://lmdee.link/0ep2Ib7UXUHH",
+    "atualizado": "29/12/2026 05:13"
+  },
+  {
     "numero": 115,
     "titulo": "Pipoqueira Elétrica Mondial Popflix",
     "preco": 133.27,
@@ -90,16 +110,6 @@
     "atualizado": "27/12/2026 23:47"
   },
   {
-    "numero": 116,
-    "titulo": "Máquina de Waffle Britânia Golden",
-    "preco": 129.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
-    "atualizado": "27/12/2026 19:50"
-  },
-  {
     "numero": 104,
     "titulo": "Cafeteira Espresso de Cápsula",
     "preco": 558.83,
@@ -138,16 +148,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
     "atualizado": "27/12/2026 15:12"
-  },
-  {
-    "numero": 67,
-    "titulo": "Forma para Dadinho de Tapioca 35MM",
-    "preco": 302.17,
-    "preco_de": null,
-    "plataforma": "lomadee",
-    "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178247/104095_1.jpg?v=638983839059300000",
-    "link": "https://lmdee.link/0ep2Ib7UXUHH",
-    "atualizado": "27/12/2026 14:20"
   },
   {
     "numero": 112,
