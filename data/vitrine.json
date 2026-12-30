@@ -1,5 +1,15 @@
 [
   {
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
+    "preco": 239.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
+    "atualizado": "29/12/2026 22:30"
+  },
+  {
     "numero": 106,
     "titulo": "Air Fryer Forno Philco PAF16C 16L",
     "preco": 416.13,
@@ -157,16 +167,6 @@
     "plataforma": "mercadolivre",
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
-    "atualizado": "27/12/2026 15:12"
-  },
-  {
-    "numero": 108,
-    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
-    "preco": 239.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
     "atualizado": "27/12/2026 15:12"
   },
   {
