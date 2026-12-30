@@ -1,5 +1,15 @@
 [
   {
+    "numero": 113,
+    "titulo": "Garrafa Térmica 1 Litro",
+    "preco": 39.99,
+    "preco_de": 99.9,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
+    "atualizado": "30/12/2026 16:51"
+  },
+  {
     "numero": 68,
     "titulo": "Forma para Dadinho de Tapioca 35mm",
     "preco": 302.17,
@@ -168,16 +178,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183533/Sem-nome--1200-x-1200-px---3-.jpg?v=639237740261770000",
     "link": "https://lmdee.link/qLodKf31fjUw",
     "atualizado": "28/12/2026 04:59"
-  },
-  {
-    "numero": 113,
-    "titulo": "Garrafa Térmica 1 Litro",
-    "preco": 39.99,
-    "preco_de": 99.9,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco/p/MLB79547040",
-    "atualizado": "27/12/2026 23:47"
   },
   {
     "numero": 109,
