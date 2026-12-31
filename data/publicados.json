@@ -9062,5 +9062,14 @@
     "numero": 108,
     "titulo": "Máquina de Waffle Philco PWM04A 1200W 5 Temperaturas",
     "plataforma": "mercadolivre"
+  },
+  {
+    "id": "mercadolivre:cur4:3104324610",
+    "canal": "threads",
+    "quando": "2026-12-31T04:55:31.753763-03:00",
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W 5 Temperaturas",
+    "plataforma": "mercadolivre",
+    "post_id": "17965025799033230"
   }
 ]
