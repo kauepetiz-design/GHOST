@@ -9071,5 +9071,13 @@
     "titulo": "Máquina de Waffle Philco PWM04A 1200W 5 Temperaturas",
     "plataforma": "mercadolivre",
     "post_id": "17965025799033230"
+  },
+  {
+    "id": "mercadolivre:cur12:2366668566",
+    "canal": "telegram",
+    "quando": "2026-12-31T15:37:03.293837-03:00",
+    "numero": 118,
+    "titulo": "Moedor de Café Elétrico Oster Inox OMDR110 150W",
+    "plataforma": "mercadolivre"
   }
 ]
