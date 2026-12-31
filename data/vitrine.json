@@ -1,5 +1,15 @@
 [
   {
+    "numero": 108,
+    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
+    "preco": 239.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
+    "atualizado": "31/12/2026 04:54"
+  },
+  {
     "numero": 105,
     "titulo": "Panela de Pressão Elétrica Digital",
     "preco": 380.56,
@@ -78,16 +88,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/180402/2260_01.jpg?v=638993341763500000",
     "link": "https://lmdee.link/N2yT23t4lGVQ",
     "atualizado": "30/12/2026 04:50"
-  },
-  {
-    "numero": 108,
-    "titulo": "Máquina de Waffle Philco PWM04A 1200W",
-    "preco": 239.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
-    "atualizado": "29/12/2026 22:30"
   },
   {
     "numero": 70,
