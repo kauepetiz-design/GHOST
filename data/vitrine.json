@@ -1,5 +1,15 @@
 [
   {
+    "numero": 104,
+    "titulo": "Cafeteira Espresso de Cápsula",
+    "preco": 558.83,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
+    "atualizado": "01/01/2027 17:19"
+  },
+  {
     "numero": 105,
     "titulo": "Panela de Pressão Elétrica Digital",
     "preco": 380.56,
@@ -167,16 +177,6 @@
     "plataforma": "lomadee",
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
     "link": "https://lmdee.link/onrvruRIfenp",
-    "atualizado": "29/12/2026 15:44"
-  },
-  {
-    "numero": 104,
-    "titulo": "Cafeteira Espresso de Cápsula",
-    "preco": 558.83,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-c30-capsulas-pretas-e-pretas/p/MLB24044635",
     "atualizado": "29/12/2026 15:44"
   },
   {
