@@ -1,5 +1,25 @@
 [
   {
+    "numero": 105,
+    "titulo": "Panela de Pressão Elétrica Digital",
+    "preco": 380.56,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
+    "atualizado": "01/01/2027 15:49"
+  },
+  {
+    "numero": 109,
+    "titulo": "Air Fryer Philips Walita Série 2000",
+    "preco": 421.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
+    "atualizado": "01/01/2027 15:49"
+  },
+  {
     "numero": 131,
     "titulo": "Pote Batch Cooking Hermético 3L",
     "preco": 30.58,
@@ -50,16 +70,6 @@
     "atualizado": "31/12/2026 21:18"
   },
   {
-    "numero": 109,
-    "titulo": "Air Fryer Philips Walita Série 2000",
-    "preco": 421.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/fritadeira-airfryer-digital-serie-2000-xl-preta-1700w-na230-philips-walita/p/MLB39956064",
-    "atualizado": "31/12/2026 17:06"
-  },
-  {
     "numero": 73,
     "titulo": "Prato de Bolo Elegance Redondo 30cm",
     "preco": 108.76,
@@ -88,16 +98,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/p/MLB6809819462",
     "atualizado": "31/12/2026 04:54"
-  },
-  {
-    "numero": 105,
-    "titulo": "Panela de Pressão Elétrica Digital",
-    "preco": 380.56,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38/p/MLB24073799",
-    "atualizado": "30/12/2026 22:19"
   },
   {
     "numero": 71,
