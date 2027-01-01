@@ -1,5 +1,25 @@
 [
   {
+    "numero": 120,
+    "titulo": "Cafeteira Prensa Francesa 600 ml",
+    "preco": 39.6,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/cafeteira-prensa-francesa-600ml-cafe-cha-leite-3-modelos/p/MLB80201728",
+    "atualizado": "31/12/2026 21:18"
+  },
+  {
+    "numero": 119,
+    "titulo": "Espremedor de Frutas Mondial Turbo",
+    "preco": 117.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/espremedor-de-frutas-mondial-turbo-citrus-e01-125l-110v/up/MLBU6132650458",
+    "atualizado": "31/12/2026 21:18"
+  },
+  {
     "numero": 109,
     "titulo": "Air Fryer Philips Walita Série 2000",
     "preco": 421.0,
@@ -318,26 +338,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178950/104305_1.jpg?v=638987432514330000",
     "link": "https://lmdee.link/4NsUZo4hYw4r",
     "atualizado": "24/12/2026 20:25"
-  },
-  {
-    "numero": 120,
-    "titulo": "Cafeteira Prensa Francesa 600 ml",
-    "preco": 39.6,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/cafeteira-prensa-francesa-600ml-cafe-cha-leite-3-modelos/p/MLB80201728",
-    "atualizado": "23/12/2026 20:42"
-  },
-  {
-    "numero": 119,
-    "titulo": "Espremedor de Frutas Mondial Turbo",
-    "preco": 117.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/espremedor-de-frutas-mondial-turbo-citrus-e01-125l-110v/up/MLBU6132650458",
-    "atualizado": "22/12/2026 20:47"
   },
   {
     "numero": 91,
