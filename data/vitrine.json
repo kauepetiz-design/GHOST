@@ -1,5 +1,15 @@
 [
   {
+    "numero": 116,
+    "titulo": "Máquina de Waffle Britânia Golden",
+    "preco": 129.0,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
+    "atualizado": "02/01/2027 15:40"
+  },
+  {
     "numero": 119,
     "titulo": "Espremedor de Frutas Mondial Turbo",
     "preco": 117.0,
@@ -208,16 +218,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/183465/104437_1.jpg?v=639221612922970000",
     "link": "https://lmdee.link/onrvruRIfenp",
     "atualizado": "29/12/2026 15:44"
-  },
-  {
-    "numero": 116,
-    "titulo": "Máquina de Waffle Britânia Golden",
-    "preco": 129.0,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/p/MLB3389997383",
-    "atualizado": "29/12/2026 05:13"
   },
   {
     "numero": 67,
