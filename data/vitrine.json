@@ -1,5 +1,25 @@
 [
   {
+    "numero": 107,
+    "titulo": "Seladora a Vácuo Electrolux",
+    "preco": 439.9,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
+    "atualizado": "02/01/2027 04:40"
+  },
+  {
+    "numero": 110,
+    "titulo": "Forno Elétrico de Bancada Philco 46",
+    "preco": 394.71,
+    "preco_de": null,
+    "plataforma": "mercadolivre",
+    "imagem": "placeholder.jpg",
+    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
+    "atualizado": "02/01/2027 04:40"
+  },
+  {
     "numero": 82,
     "titulo": "Assadeira Smart para Pão Francês",
     "preco": 350.0,
@@ -78,16 +98,6 @@
     "imagem": "https://vemplast.vteximg.com.br/arquivos/ids/178188/921_1.jpg.jpg?v=638983828431400000",
     "link": "https://lmdee.link/qWVe5h9eQXWX",
     "atualizado": "01/01/2027 05:06"
-  },
-  {
-    "numero": 107,
-    "titulo": "Seladora a Vácuo Electrolux",
-    "preco": 439.9,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/seladora-a-vacuo-portatil-electrolux-e-funcoes-bobina-refil-organizador-alimentos-cozinha-freezer-e-geladeira/p/MLB72712683",
-    "atualizado": "31/12/2026 22:35"
   },
   {
     "numero": 120,
@@ -268,16 +278,6 @@
     "imagem": "placeholder.jpg",
     "link": "https://www.mercadolivre.com.br/cafeteira-eletrica-12l-programavel-800w-127v-electrolux/up/MLBU3159435553",
     "atualizado": "26/12/2026 21:35"
-  },
-  {
-    "numero": 110,
-    "titulo": "Forno Elétrico de Bancada Philco 46",
-    "preco": 394.71,
-    "preco_de": null,
-    "plataforma": "mercadolivre",
-    "imagem": "placeholder.jpg",
-    "link": "https://www.mercadolivre.com.br/forno-eletrico-philco-pfe48ib-46l-1500w-127v/up/MLBU760886460",
-    "atualizado": "26/12/2026 19:20"
   },
   {
     "numero": 128,
